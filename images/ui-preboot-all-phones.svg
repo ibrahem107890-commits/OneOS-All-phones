@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" width="420" height="760">
+  <defs>
+    <linearGradient id="phoneBg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="400" height="740" rx="42" fill="url(#phoneBg2)" stroke="#334155" stroke-width="4"/>
+  <circle cx="210" cy="34" r="7" fill="#1E293B"/>
+
+  <text x="36" y="78" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">Pre-Boot Checks</text>
+  <rect x="318" y="56" width="66" height="26" rx="13" fill="#0F766E"/>
+  <text x="351" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">READY</text>
+
+  <!-- Checklist Cards -->
+  <rect x="28" y="106" width="364" height="74" rx="16" fill="#1E293B"/>
+  <text x="48" y="136" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34D399">✓ All-Phones Compatibility</text>
+  <text x="48" y="160" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">HONOR / Pixel / Xiaomi / OnePlus / OPPO / Galaxy</text>
+
+  <rect x="28" y="194" width="364" height="74" rx="16" fill="#1E293B"/>
+  <text x="48" y="224" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34D399">✓ Android Version Bridge</text>
+  <text x="48" y="248" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Android 11 – Android 18 Beta (APEX &amp; Binder Shims)</text>
+
+  <rect x="28" y="282" width="364" height="74" rx="16" fill="#1E293B"/>
+  <text x="48" y="312" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34D399">✓ Root Manager Active</text>
+  <text x="48" y="336" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">KernelSU / Magisk / APatch · Isolated Guest Storage</text>
+
+  <rect x="28" y="370" width="364" height="74" rx="16" fill="#1E293B"/>
+  <text x="48" y="400" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#38BDF8">✓ Status: Beta Build 0.5.61</text>
+  <text x="48" y="424" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Host OS Data Guarded · Vol Up + Vol Down Return</text>
+
+  <!-- Boot Action -->
+  <rect x="28" y="620" width="364" height="58" rx="18" fill="#1C5FD6"/>
+  <text x="210" y="655" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">Boot Guest System ➔</text>
+
+  <text x="210" y="706" font-family="system-ui, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">Hold Vol Up + Vol Down 3s to return anytime</text>
+</svg>

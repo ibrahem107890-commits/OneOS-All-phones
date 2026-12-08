@@ -1,18 +1,14 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark-2x.png">
-  <source media="(prefers-color-scheme: light)" srcset="images/banner-light-2x.png">
-  <img alt="OneOS All Phones" src="images/banner-dark-2x.png" width="100%">
-</picture>
+<img alt="OneOS All Phones" src="images/banner-all-phones.svg" width="100%">
 
 # OneOS All Phones
 
 **Another Android, next to your stock OS. Nothing flashed.**
 
 <p>
-  <img alt="Status: experimental" src="https://img.shields.io/badge/status-experimental-D97706?style=flat-square&labelColor=2B3445">
-  <img alt="Android 11 to 18 Beta" src="https://img.shields.io/badge/Android-11%20--%2018%20Beta-1C5FD6?style=flat-square&labelColor=2B3445">
+  <img alt="Status: Beta" src="https://img.shields.io/badge/status-Beta-1C5FD6?style=flat-square&labelColor=2B3445">
+  <img alt="Android 11 to 18 Beta" src="https://img.shields.io/badge/Android-11%20--%2018%20Beta-0F766E?style=flat-square&labelColor=2B3445">
   <img alt="Devices: All Phones" src="https://img.shields.io/badge/Devices-All%20Phones-10B981?style=flat-square&labelColor=2B3445">
   <img alt="HONOR X5a to Latest" src="https://img.shields.io/badge/HONOR-X5a%20--%20Latest-0EA5E9?style=flat-square&labelColor=2B3445">
   <img alt="Root: KernelSU / Magisk / APatch" src="https://img.shields.io/badge/root-KernelSU%20%7C%20Magisk%20%7C%20APatch-1C5FD6?style=flat-square&labelColor=2B3445">
@@ -26,52 +22,53 @@ OneOS started from [OneLineage](https://github.com/WeWaffles/OneLineage) by WeWa
 
 ---
 
-## UI Showcase
+## App Preview (All Phones · Beta)
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <img src="docs/images/redesign/cover-picker.png" alt="Adaptive System Picker" width="240"><br>
-      <b>Adaptive System Picker</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/images/redesign/cover-preboot.png" alt="Pre-Boot & Compatibility Checks" width="240"><br>
-      <b>Pre-Boot Checks</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/images/redesign/cover-settings.png" alt="Settings & Advanced Controls" width="240"><br>
-      <b>Settings & Controls</b>
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
-      <img src="docs/images/redesign/inner-picker.png" alt="Inner Display Picker" width="360"><br>
-      <b>Foldable / Tablet Adaptive Picker</b>
+      <img src="images/ui-picker-all-phones.svg" alt="OneOS All Phones System Picker" width="280"><br>
+      <b>All-Phones System Picker (HONOR, Pixel, Xiaomi, OnePlus, Galaxy)</b>
     </td>
     <td align="center" width="50%">
-      <img src="docs/images/redesign/inner-preboot.png" alt="Inner Pre-Boot View" width="360"><br>
-      <b>Foldable Pre-Boot & Root Controls</b>
+      <img src="images/ui-preboot-all-phones.svg" alt="OneOS All Phones Pre-Boot Checks" width="280"><br>
+      <b>Pre-Boot Checks &amp; Android 11–18 Beta Bridge</b>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <img src="docs/images/redesign/cover-verbose.png" alt="Verbose Boot Handoff" width="260">
-  &nbsp;&nbsp;&nbsp;
-  <img src="docs/images/redesign/oneos-icon.png" alt="OneOS Icon" width="140">
-</p>
+<details>
+<summary>More UI Screenshots (Foldable &amp; Adaptive Views)</summary>
+<br>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/images/redesign/cover-picker.png" alt="Adaptive System Picker" width="220"><br>
+      <b>Adaptive Picker</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/images/redesign/cover-preboot.png" alt="Pre-Boot Checks" width="220"><br>
+      <b>Pre-Boot View</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/images/redesign/cover-settings.png" alt="Settings" width="220"><br>
+      <b>Settings &amp; Controls</b>
+    </td>
+  </tr>
+</table>
+</details>
 
 ---
 
-## Warning
+## Important Notes
 
-Experimental. It can break your phone's data. Do not try this unless you know what you are doing. OneOS replaces core parts of a running system as root. Guards keep the guest away from your host OS data and lock-screen hardware slots, but untested phones and images can fail in new ways. You must back up your accounts and data first, and remove the screen lock (PIN, pattern, password, fingerprint, face) before switching. Only use a phone you can afford to reset. Nothing here is supported by Samsung, HONOR, Google, Xiaomi, OPPO, OnePlus, vivo, Nothing, or Motorola.
+**Beta release.** Always back up your accounts and data before switching, and remove your screen lock (PIN, pattern, password, fingerprint, face) unless you enable guest-only lock isolation. Guards keep the guest away from your host OS data and lock-screen hardware slots. Nothing here is affiliated with or supported by Samsung, HONOR, Google, Xiaomi, OPPO, OnePlus, vivo, Nothing, or Motorola.
 
 ---
 
-## Status
+## Status: Beta
 
-**Version 0.5.61 (All Phones · Android 11 – Android 18 Beta).** Supports **all rooted Android phones** across **HONOR (from HONOR X5a to the latest Magic8 / Magic7 / Magic V3), Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), Kirin, or Google Tensor chips on **Android 11, 12, 13, 14, 15, 16, 17, and Android 18 Beta**. Root is required (KernelSU, Magisk, or APatch).
+**Version 0.5.61 Beta (All Phones · Android 11 – Android 18 Beta).** Supports **all rooted Android phones** across **HONOR (from HONOR X5a to the latest Magic8 / Magic7 / Magic V3), Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), Kirin, or Google Tensor chips on **Android 11, 12, 13, 14, 15, 16, 17, and Android 18 Beta**. Root is required (KernelSU, Magisk, or APatch).
 
 **Is your phone on the list?** [docs/devices.md](docs/devices.md) lists phones across all brands (including every HONOR series from X5a onward) and Android versions (11 to 18 Beta). Per-version feature comparisons are in [docs/compatibility.md](docs/compatibility.md).
 
@@ -91,7 +88,7 @@ Experimental. It can break your phone's data. Do not try this unless you know wh
 | **OriginOS 7** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) |
 | **OxygenOS 16 (Android 16)** | **HONOR:** X5a, X5 Plus, X6/X6a/X6b, X7/X7a/X7b/X7c, X8/X8a/X8b, X9/X9a/X9b, HONOR 50/70/90 · **Samsung:** Galaxy S22/S21/S20 series, S23 FE, A34/A24/A15, M55s, A16 5G · **Google:** Pixel 8, Pixel 7 Pro, Pixel 6 · **Xiaomi:** Xiaomi 14, Redmi Note 13/11 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 |
 
-> **Android 11 – Android 18 Beta Universal Mode:** Any rooted Android device from **Android 11 (API 30)** up to **Android 18 Beta** (including every HONOR series from **HONOR X5a** to the latest **Magic** & **Number** series, Samsung One UI, Google Pixel, Xiaomi HyperOS/MIUI, OnePlus OxygenOS, OPPO ColorOS, vivo OriginOS, Nothing OS, Motorola, Realme, and Sony) can run compatible GSI guest systems using generic binder/HAL and APEX compatibility bridges. Untested models show a warning before switching.
+> **Android 11 – Android 18 Beta Universal Mode:** Any rooted Android device from **Android 11 (API 30)** up to **Android 18 Beta** (including every HONOR series from **HONOR X5a** to the latest **Magic** & **Number** series, Samsung One UI, Google Pixel, Xiaomi HyperOS/MIUI, OnePlus OxygenOS, OPPO ColorOS, vivo OriginOS, Nothing OS, Motorola, Realme, and Sony) can run compatible GSI guest systems using generic binder/HAL and APEX compatibility bridges.
 
 ---
 
@@ -99,7 +96,7 @@ Experimental. It can break your phone's data. Do not try this unless you know wh
 
 Before anything else (do not skip these):
 
-1. **Back up your accounts and data.** Back up cloud data, photos, and anything else you can't lose. OneOS guards host OS data, but it is experimental.
+1. **Back up your accounts and data.** Back up cloud data, photos, and anything else you can't lose. OneOS guards host OS data, but it is in **Beta**.
 2. **Remove your screen lock.** Settings › Security / Lock screen › Screen lock type › None or Swipe: no PIN, pattern, password, fingerprint, or face. If something goes wrong and the phone boot-loops, a locked phone may need a factory reset to recover.
 3. **Root, battery, and heat.** The phone must be rooted (KernelSU, Magisk, or APatch), on **Android 11 – Android 18 Beta**, charged to at least 30 %, and not hot (under 42 °C).
 

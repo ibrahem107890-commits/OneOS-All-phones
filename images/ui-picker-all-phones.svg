@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" width="420" height="760">
+  <defs>
+    <linearGradient id="phoneBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="heroCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Phone Frame -->
+  <rect x="10" y="10" width="400" height="740" rx="42" fill="url(#phoneBg)" stroke="#334155" stroke-width="4"/>
+  <circle cx="210" cy="34" r="7" fill="#1E293B"/>
+
+  <!-- Top Bar -->
+  <text x="36" y="78" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">OneOS All Phones</text>
+  <rect x="318" y="56" width="66" height="26" rx="13" fill="#1C5FD6"/>
+  <text x="351" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">BETA</text>
+
+  <!-- Device Banner (Non-Samsung / All Phones) -->
+  <rect x="28" y="100" width="364" height="78" rx="18" fill="#1E293B" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="46" y="128" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">UNIVERSAL DEVICE MODE</text>
+  <text x="46" y="152" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">HONOR · Pixel · Xiaomi · OnePlus · Galaxy</text>
+  <text x="46" y="170" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Android 11 to Android 18 Beta · KernelSU Ready</text>
+
+  <!-- Active Guest Card -->
+  <rect x="28" y="196" width="364" height="176" rx="22" fill="url(#heroCard)"/>
+  <text x="50" y="232" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#BAE6FD">GUEST SYSTEM PICKER</text>
+  <text x="50" y="268" font-family="system-ui, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">Android 18 Beta</text>
+  <text x="50" y="294" font-family="system-ui, sans-serif" font-size="13" fill="#E0F2FE">Works on HONOR Magic7 / X5a, Pixel, Xiaomi, Galaxy</text>
+  <rect x="50" y="316" width="136" height="36" rx="12" fill="#FFFFFF"/>
+  <text x="118" y="339" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Switch Now</text>
+
+  <!-- Other Systems List -->
+  <text x="32" y="406" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#94A3B8">AVAILABLE GUEST SYSTEMS</text>
+
+  <rect x="28" y="422" width="364" height="64" rx="16" fill="#1E293B"/>
+  <text x="48" y="450" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">ColorOS 17 (Global)</text>
+  <text x="48" y="472" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">All Phones · HONOR, Pixel, Xiaomi, OnePlus, Samsung</text>
+
+  <rect x="28" y="498" width="364" height="64" rx="16" fill="#1E293B"/>
+  <text x="48" y="526" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">HyperOS 4 (Xiaomi 18 Fold)</text>
+  <text x="48" y="548" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">All Phones · Foldable &amp; Bar Adaptive UI</text>
+
+  <rect x="28" y="574" width="364" height="64" rx="16" fill="#1E293B"/>
+  <text x="48" y="602" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Nothing OS 5.0 · OriginOS 7</text>
+  <text x="48" y="624" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">All Phones · Snapdragon / MediaTek / Tensor / Exynos</text>
+
+  <rect x="28" y="650" width="364" height="64" rx="16" fill="#1E293B"/>
+  <text x="48" y="678" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Infinity-X 4.1 · OxygenOS 16</text>
+  <text x="48" y="700" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Legacy &amp; Modern · Android 11 to Android 18 Beta</text>
+</svg>
