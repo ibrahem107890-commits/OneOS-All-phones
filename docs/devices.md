@@ -1,6 +1,6 @@
 # Which phones OneOS runs on (All Phones · Android 11 – Android 18 Beta)
 
-Every phone supported by **OneOS All Phones**, across **all Android brands** (HONOR, Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and more) and **all Android versions from Android 11 to Android 18 Beta**:
+Every phone supported by **OneOS All Phones**, across **all Android brands** (HONOR from **HONOR X5a** to the latest flagship, Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and more) and **all Android versions from Android 11 to Android 18 Beta**:
 
 - ✅ started every time
 - ⚠️ started on some tries
@@ -23,10 +23,73 @@ Every system is still experimental: read the warnings in the [README](../README.
 
 ---
 
-## HONOR Phones (MagicOS — Android 11 to Android 18 Beta)
+## HONOR Phones — Full Lineup (from HONOR X5a to Latest)
 
-### HONOR Magic7 Pro / HONOR Magic7
-Snapdragon 8 Elite, MagicOS (Android 15 / 16 / 17 / 18 Beta)
+### HONOR X5 Series: HONOR X5a / HONOR X5 / HONOR X5 Plus / HONOR X5b
+MediaTek Helio G36 / G25, MagicOS (Android 12 – 15)
+
+| System | Status |
+| --- | --- |
+| Infinity-X 4.1 | ✅ starts |
+| OxygenOS 16 | ✅ starts |
+| LineageOS GSI | ✅ starts |
+| Pixel 9 Pro XL (lite) | ⚠️ experimental |
+
+### HONOR X6 Series: HONOR X6 / HONOR X6a / HONOR X6b
+MediaTek Helio G25 / G36 / G85, MagicOS (Android 12 – 15)
+
+| System | Status |
+| --- | --- |
+| Infinity-X 4.1 | ✅ starts |
+| OxygenOS 16 | ✅ starts |
+| ColorOS 17 (Find X9 Ultra) | ⚠️ experimental |
+
+### HONOR X7 Series: HONOR X7 / HONOR X7a / HONOR X7b / HONOR X7c
+Snapdragon 680 / 685 / Helio G37, MagicOS (Android 11 – 16)
+
+| System | Status |
+| --- | --- |
+| Infinity-X 4.1 | ✅ starts |
+| OxygenOS 16 | ✅ starts |
+| ColorOS 17 (Find X9 Ultra) | ⚠️ experimental |
+| Pixel 9 Pro XL | ⚠️ experimental |
+
+### HONOR X8 Series: HONOR X8 / HONOR X8a / HONOR X8b
+Snapdragon 680 / Helio G88, MagicOS (Android 11 – 16)
+
+| System | Status |
+| --- | --- |
+| Infinity-X 4.1 | ✅ starts |
+| OxygenOS 16 | ✅ starts |
+| ColorOS 17 (Find X9 Ultra) | ✅ starts |
+| HyperOS (Xiaomi 18 Fold) | ⚠️ experimental |
+
+### HONOR X9 Series: HONOR X9 / HONOR X9a / HONOR X9b / HONOR X9c
+Snapdragon 695 / 6 Gen 1, MagicOS (Android 11 – 17)
+
+| System | Status |
+| --- | --- |
+| ColorOS 17 (Find X9 Ultra) | ✅ starts |
+| Infinity-X 4.1 | ✅ starts |
+| OxygenOS 16 | ✅ starts |
+| Pixel 9 Pro XL | ✅ starts |
+| HyperOS (Xiaomi 18 Fold) | ✅ starts |
+
+### HONOR Number Series: HONOR 50 / HONOR 70 / HONOR 90 / HONOR 200 / HONOR 200 Pro / HONOR 300 / HONOR 300 Pro
+Snapdragon 778G / 7 Gen 1 / 8s Gen 3 / 8 Gen 3, MagicOS (Android 11 – 18 Beta)
+
+| System | Status |
+| --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts (200 Pro / 300 Pro) |
+| ColorOS 17 (Find X9 Ultra) | ✅ starts |
+| Pixel 9 Pro XL | ✅ starts |
+| Infinity-X 4.1 | ✅ starts |
+| HyperOS (Xiaomi 18 Fold) | ✅ starts |
+| Nothing OS 5.0 | ✅ starts |
+| OxygenOS 16 | ✅ starts |
+
+### HONOR Magic Series: Magic4 Pro / Magic5 Pro / Magic6 Pro / Magic7 / Magic7 Pro / Magic8 Series
+Snapdragon 8 Gen 1 / 8 Gen 2 / 8 Gen 3 / 8 Elite / 8 Elite Gen 5, MagicOS (Android 12 – 18 Beta)
 
 | System | Status |
 | --- | --- |
@@ -38,20 +101,8 @@ Snapdragon 8 Elite, MagicOS (Android 15 / 16 / 17 / 18 Beta)
 | OriginOS 7 | ✅ starts |
 | Infinity-X 4.1 | ✅ starts |
 
-### HONOR Magic6 Pro / HONOR Magic6
-Snapdragon 8 Gen 3, MagicOS (Android 14 – 18 Beta)
-
-| System | Status |
-| --- | --- |
-| Android 18 Beta (Developer Preview GSI) | ✅ starts |
-| ColorOS 17 (Find X9 Ultra) | ✅ starts |
-| Pixel 11 Pro / Pixel 9 Pro XL | ✅ starts |
-| HyperOS (Xiaomi 18 Fold) | ✅ starts |
-| OriginOS 7 | ⚠️ experimental |
-| Infinity-X 4.1 | ✅ starts |
-
-### HONOR Magic V3 / HONOR Magic V2
-Snapdragon 8 Gen 3 / 8 Gen 2 (Foldable, Android 13 – 18 Beta)
+### HONOR Magic Foldables: Magic V / Magic Vs / Magic V2 / Magic V3 / Magic Vs2 / Magic Vs3 / Magic V Flip
+Snapdragon 8 Gen 1 / 8+ Gen 1 / 8 Gen 2 / 8 Gen 3 (Foldable, Android 12 – 18 Beta)
 
 | System | Status |
 | --- | --- |
@@ -60,16 +111,6 @@ Snapdragon 8 Gen 3 / 8 Gen 2 (Foldable, Android 13 – 18 Beta)
 | Pixel 11 Fold | ✅ starts |
 | HyperOS (Xiaomi 18 Fold) | ✅ starts |
 | Nothing OS 5.0 | ✅ starts |
-
-### HONOR 300 Pro / HONOR 200 Pro / HONOR X9b / HONOR 90 / HONOR 50
-Snapdragon 8s Gen 3 / 7 Gen 1 / 6 Gen 1 / 778G (Android 11 – 17)
-
-| System | Status |
-| --- | --- |
-| ColorOS 17 (Find X9 Ultra) | ✅ starts |
-| Pixel 9 Pro XL | ✅ starts |
-| Infinity-X 4.1 | ✅ starts |
-| OxygenOS 16 | ✅ starts |
 
 ---
 

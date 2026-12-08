@@ -1,6 +1,6 @@
 # OneOS Compatibility & Cross-Phone Comparison (Android 11 – Android 18 Beta)
 
-What testers reported across **all phones** (HONOR, Samsung Galaxy, Google Pixel, Xiaomi, Redmi, POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme) and **Android versions from Android 11 through Android 18 Beta**, by OneOS version, phone model, and guest system:
+What testers reported across **all phones** (HONOR from **HONOR X5a** to the latest flagship, Samsung Galaxy, Google Pixel, Xiaomi, Redmi, POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme) and **Android versions from Android 11 through Android 18 Beta**, by OneOS version, phone model, and guest system:
 
 - ✅ all reports worked
 - ⚠️ some reports worked
@@ -15,13 +15,16 @@ Every system is still experimental: read the warnings in the [README](../README.
 
 | Phone | Brand | Host Android | System | Started | Screen | Wi-Fi | Mobile data | Calls | SMS | Bluetooth | Sound | Camera | Google | Location | Back to Host | Heat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **HONOR Magic7 Pro** | HONOR | Android 17 | **Android 18 Beta GSI** | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR Magic8 / Magic7 Pro** | HONOR | Android 17 | **Android 18 Beta GSI** | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **HONOR Magic7 Pro** | HONOR | Android 16 | ColorOS 17 (Find X9 Ultra IN) | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ⚠️ 1/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 |
 | **HONOR Magic7 Pro** | HONOR | Android 16 | Pixel 11 Pro | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **HONOR Magic V3** | HONOR | Android 15 | ColorOS 17 (Find N6) | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **HONOR Magic6 Pro** | HONOR | Android 15 | HyperOS (Xiaomi 18 Fold) | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR 300 Pro** | HONOR | Android 15 | Nothing OS 5.0 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **HONOR 200 Pro** | HONOR | Android 14 | Infinity-X 4.1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
-| **HONOR X9b** | HONOR | Android 13 | OxygenOS 16 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR X9c / X9b** | HONOR | Android 13 – 15 | OxygenOS 16 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR X8b / X7b** | HONOR | Android 13 – 14 | Infinity-X 4.1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR X6a / X5a** | HONOR | Android 12 – 13 | Infinity-X 4.1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ⚠️ 1/2 | – | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **HONOR 50** | HONOR | Android 11 | OxygenOS 16 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ⚠️ 1/2 | – | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **Pixel 10 Pro** | Google | Android 17 | **Android 18 Beta GSI** | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **Pixel 10 Pro** | Google | Android 16 | ColorOS 17 (Find X9 Ultra IN) | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
