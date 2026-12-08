@@ -8,7 +8,7 @@
 **نظام أندرويد ثانٍ بجانب نظام هاتفك الأصلي، بدون تفليش أو تعديل على النظام الأساسي.**
 
 <p>
-  <img alt="Version: 0.5.6.2 Beta" src="https://img.shields.io/badge/version-0.5.6.2%20Beta-1C5FD6?style=flat-square&labelColor=2B3445">
+  <img alt="Version: 0.5.64 beta" src="https://img.shields.io/badge/version-0.5.64%20beta-1C5FD6?style=flat-square&labelColor=2B3445">
   <img alt="Status: Beta" src="https://img.shields.io/badge/status-Beta-1C5FD6?style=flat-square&labelColor=2B3445">
   <img alt="Android 11 to 18 Beta" src="https://img.shields.io/badge/Android-11%20--%2018%20Beta-0F766E?style=flat-square&labelColor=2B3445">
   <img alt="Devices: All Phones" src="https://img.shields.io/badge/Devices-All%20Phones-10B981?style=flat-square&labelColor=2B3445">
@@ -28,7 +28,7 @@
 
 ## English Documentation
 
-**OneOS All Phones (v0.5.6.2 Beta)** runs a second Android system next to your phone's stock OS (MagicOS, One UI, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone running Android 11 through Android 18 Beta**—including the full **HONOR lineup from HONOR X5a to the latest Magic & X series**—without flashing anything.
+**OneOS All Phones (v0.5.64 beta)** runs a second Android system next to your phone's stock OS (MagicOS, One UI, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone running Android 11 through Android 18 Beta**—including the full **HONOR lineup from HONOR X5a to the latest Magic & X series**—without flashing anything.
 
 With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your custom ROM (`.img` / `.img.gz`)**, you can run **PixelOS 17**, **Project Infinity X**, **Android 18 Developer Preview**, **Pixel Android 18 Preview**, **OxygenOS 16**, **ColorOS 17**, **HyperOS 4**, and custom GSI builds on non-Samsung devices such as **HONOR (e.g. BRP-NX1 / HNBRP-Q1 / MagicOS 10)**, Google Pixel, Xiaomi, OnePlus, OPPO, vivo, Nothing, and Motorola.
 
@@ -139,7 +139,7 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 ## Status: Beta
 
-**Version 0.5.6.2 Beta (All Phones · Android 11 – Android 18 Beta).** Supports **all rooted Android phones** across **HONOR (from HONOR X5a to the latest Magic8 / Magic7 / Magic V3), Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), Kirin, or Google Tensor chips on **Android 11, 12, 13, 14, 15, 16, 17, and Android 18 Beta**. Root is required (KernelSU, Magisk, or APatch).
+**Version 0.5.64 beta (All Phones · Android 11 – Android 18 Beta).** Supports **all rooted Android phones** across **HONOR (from HONOR X5a to the latest Magic8 / Magic7 / Magic V3), Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), Kirin, or Google Tensor chips on **Android 11, 12, 13, 14, 15, 16, 17, and Android 18 Beta**. Root is required (KernelSU, Magisk, or APatch).
 
 **Is your phone on the list?** [docs/devices.md](docs/devices.md) lists phones across all brands (including every HONOR series from X5a onward) and Android versions (11 to 18 Beta). Per-version feature comparisons are in [docs/compatibility.md](docs/compatibility.md).
 
@@ -194,7 +194,7 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 ## التوثيق باللغة العربية (Arabic Documentation)
 
-يقوم مشروع **OneOS All Phones (الإصدار 0.5.6.2 Beta)** بتشغيل نظام أندرويد ثانٍ (ضيف) بجانب نظام هاتفك الأصلي (مثل MagicOS، One UI، Pixel UI، HyperOS، ColorOS، OxygenOS، OriginOS، Nothing OS، أو AOSP/LineageOS) على **أي هاتف أندرويد يحتوي على صلاحيات الروت ويعمل بنظام Android 11 حتى Android 18 Beta** — بما في ذلك **سلسلة هواتف HONOR الكاملة من HONOR X5a وحتى أحدث إصدارات Magic و X** — وذلك بدون أي تفليش (Flashing) أو تغيير على النظام الأساسي.
+يقوم مشروع **OneOS All Phones (الإصدار 0.5.64 beta)** بتشغيل نظام أندرويد ثانٍ (ضيف) بجانب نظام هاتفك الأصلي (مثل MagicOS، One UI، Pixel UI، HyperOS، ColorOS، OxygenOS، OriginOS، Nothing OS، أو AOSP/LineageOS) على **أي هاتف أندرويد يحتوي على صلاحيات الروت ويعمل بنظام Android 11 حتى Android 18 Beta** — بما في ذلك **سلسلة هواتف HONOR الكاملة من HONOR X5a وحتى أحدث إصدارات Magic و X** — وذلك بدون أي تفليش (Flashing) أو تغيير على النظام الأساسي.
 
 من خلال **الوضع الشامل (Universal mode - All devices)** و**الفحص السريع للهاتف (Quick Phone Scan)** وميزة **+ Add your custom ROM (`.img` / `.img.gz`)**، يمكنك تشغيل أنظمة **PixelOS 17** و**Project Infinity X** و**Android 18 Developer Preview** و**Pixel Android 18 Preview** و**OxygenOS 16** و**ColorOS 17** و**HyperOS 4** أو أي ملفات GSI مخصصة على هواتف غير سامسونغ مثل **HONOR (مثل BRP-NX1 / HNBRP-Q1 / MagicOS 10)**، وGoogle Pixel، وXiaomi، وOnePlus، وOPPO، وvivo، وNothing، وMotorola.
 
@@ -209,9 +209,9 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 ---
 
-### حالة المشروع: Beta (الإصدار 0.5.6.2)
+### حالة المشروع: Beta (الإصدار 0.5.64 beta)
 
-**الإصدار 0.5.6.2 Beta (لجميع الهواتف · Android 11 – Android 18 Beta).** يدعم **جميع هواتف أندرويد المزودة بالروت** من شركات **HONOR (من HONOR X5a إلى أحدث هواتف Magic8 / Magic7 / Magic V3)، وSamsung Galaxy، وGoogle Pixel، وXiaomi / Redmi / POCO، وOnePlus، وOPPO، وvivo، وNothing، وMotorola، وRealme، وSony** بمعالجات Snapdragon أو Exynos أو MediaTek (Dimensity / Helio) أو Kirin أو Google Tensor على أنظمة **Android 11، 12، 13، 14، 15، 16، 17، وAndroid 18 Beta**. يتطلب وجود روت (KernelSU أو Magisk أو APatch).
+**الإصدار 0.5.64 beta (لجميع الهواتف · Android 11 – Android 18 Beta).** يدعم **جميع هواتف أندرويد المزودة بالروت** من شركات **HONOR (من HONOR X5a إلى أحدث هواتف Magic8 / Magic7 / Magic V3)، وSamsung Galaxy، وGoogle Pixel، وXiaomi / Redmi / POCO، وOnePlus، وOPPO، وvivo، وNothing، وMotorola، وRealme، وSony** بمعالجات Snapdragon أو Exynos أو MediaTek (Dimensity / Helio) أو Kirin أو Google Tensor على أنظمة **Android 11، 12، 13، 14، 15، 16، 17، وAndroid 18 Beta**. يتطلب وجود روت (KernelSU أو Magisk أو APatch).
 
 **هل هاتفك ضمن القائمة؟** يعرض ملف [docs/devices.md](docs/devices.md) قائمة الهواتف المدعومة عبر جميع الشركات (بما فيها كل سلسلة HONOR من X5a فما فوق) وإصدارات أندرويد (من 11 إلى 18 Beta)، كما تتوفر مقارنات المزايا لكل إصدار في [docs/compatibility.md](docs/compatibility.md).
 
