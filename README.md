@@ -7,6 +7,7 @@
 **Another Android, next to your stock OS. Nothing flashed.**
 
 <p>
+  <img alt="Version: 0.5.6.2 Beta" src="https://img.shields.io/badge/version-0.5.6.2%20Beta-1C5FD6?style=flat-square&labelColor=2B3445">
   <img alt="Status: Beta" src="https://img.shields.io/badge/status-Beta-1C5FD6?style=flat-square&labelColor=2B3445">
   <img alt="Android 11 to 18 Beta" src="https://img.shields.io/badge/Android-11%20--%2018%20Beta-0F766E?style=flat-square&labelColor=2B3445">
   <img alt="Devices: All Phones" src="https://img.shields.io/badge/Devices-All%20Phones-10B981?style=flat-square&labelColor=2B3445">
@@ -16,7 +17,7 @@
 
 </div>
 
-**OneOS All Phones** runs a second Android system next to your phone's stock OS (MagicOS, One UI, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone running Android 11 through Android 18 Beta**—including the full **HONOR lineup from HONOR X5a to the latest Magic & X series**—without flashing anything.
+**OneOS All Phones (v0.5.6.2 Beta)** runs a second Android system next to your phone's stock OS (MagicOS, One UI, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone running Android 11 through Android 18 Beta**—including the full **HONOR lineup from HONOR X5a to the latest Magic & X series**—without flashing anything.
 
 With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your custom ROM (`.img` / `.img.gz`)**, you can run **PixelOS 17**, **Project Infinity X**, **Android 18 Developer Preview**, **Pixel Android 18 Preview**, **OxygenOS 16**, **ColorOS 17**, **HyperOS 4**, and custom GSI builds on non-Samsung devices such as **HONOR (e.g. BRP-NX1 / HNBRP-Q1 / MagicOS 10)**, Google Pixel, Xiaomi, OnePlus, OPPO, vivo, Nothing, and Motorola.
 
@@ -114,9 +115,9 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 ---
 
-## Status: Beta
+## Status: Beta (v0.5.6.2)
 
-**Version 0.5.61 Beta (All Phones · Android 11 – Android 18 Beta).** Supports **all rooted Android phones** across **HONOR (from HONOR X5a to the latest Magic8 / Magic7 / Magic V3), Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), Kirin, or Google Tensor chips on **Android 11, 12, 13, 14, 15, 16, 17, and Android 18 Beta**. Root is required (KernelSU, Magisk, or APatch).
+**Version 0.5.6.2 Beta (All Phones · Android 11 – Android 18 Beta).** Supports **all rooted Android phones** across **HONOR (from HONOR X5a to the latest Magic8 / Magic7 / Magic V3), Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), Kirin, or Google Tensor chips on **Android 11, 12, 13, 14, 15, 16, 17, and Android 18 Beta**. Root is required (KernelSU, Magisk, or APatch).
 
 **Is your phone on the list?** [docs/devices.md](docs/devices.md) lists phones across all brands (including every HONOR series from X5a onward) and Android versions (11 to 18 Beta). Per-version feature comparisons are in [docs/compatibility.md](docs/compatibility.md).
 
