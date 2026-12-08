@@ -1,6 +1,6 @@
 # OneOS Compatibility & Cross-Phone Comparison
 
-What testers reported across **all phones** (Samsung Galaxy, Google Pixel, Xiaomi, Redmi, POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme) by OneOS version, phone model, and guest system:
+What testers reported across **all phones** (HONOR, Samsung Galaxy, Google Pixel, Xiaomi, Redmi, POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme) by OneOS version, phone model, and guest system:
 
 - ✅ all reports worked
 - ⚠️ some reports worked
@@ -15,6 +15,12 @@ Every system is still experimental: read the warnings in the [README](../README.
 
 | Phone | Brand | System | Started | Screen | Wi-Fi | Mobile data | Calls | SMS | Bluetooth | Sound | Camera | Google | Location | Back to Host | Heat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **HONOR Magic7 Pro** | HONOR | ColorOS 17 (Find X9 Ultra IN) | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ⚠️ 1/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 | ✅ 2/2 |
+| **HONOR Magic7 Pro** | HONOR | Pixel 11 Pro | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR Magic V3** | HONOR | ColorOS 17 (Find N6) | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR Magic6 Pro** | HONOR | HyperOS (Xiaomi 18 Fold) | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR 200 Pro** | HONOR | Infinity-X 4.1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
+| **HONOR X9b** | HONOR | OxygenOS 16 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **Pixel 10 Pro** | Google | ColorOS 17 (Find X9 Ultra IN) | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **Pixel 10 Pro** | Google | HyperOS (Xiaomi 18 Fold) | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ⚠️ 1/2 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |
 | **Pixel 9 Pro XL** | Google | Nothing OS 5.0 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 | ✅ 1/1 |

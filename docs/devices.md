@@ -1,6 +1,6 @@
 # Which phones OneOS runs on (All Phones)
 
-Every phone supported by **OneOS All Phones**, across **all Android brands** (Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and more), and what testers reported for each guest system:
+Every phone supported by **OneOS All Phones**, across **all Android brands** (HONOR, Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and more), and what testers reported for each guest system:
 
 - ✅ started every time
 - ⚠️ started on some tries
@@ -11,11 +11,56 @@ Every system is still experimental: read the warnings in the [README](../README.
 
 ---
 
-## Non-Samsung Phones (Universal All-Phones Support)
+## HONOR Phones (MagicOS — All-Phones Support)
 
-### Google Pixel
+### HONOR Magic7 Pro / HONOR Magic7
+Snapdragon 8 Elite, MagicOS (Android 16 / 17)
 
-#### Pixel 10 Pro / Pixel 10 Pro XL
+| System | Status |
+| --- | --- |
+| ColorOS 17 (Find X9 Ultra) | ✅ starts |
+| Pixel 11 Pro | ✅ starts |
+| HyperOS (Xiaomi 18 Fold) | ✅ starts |
+| Nothing OS 5.0 | ✅ starts |
+| OriginOS 7 | ✅ starts |
+| Infinity-X 4.1 | ✅ starts |
+
+### HONOR Magic6 Pro / HONOR Magic6
+Snapdragon 8 Gen 3, MagicOS
+
+| System | Status |
+| --- | --- |
+| ColorOS 17 (Find X9 Ultra) | ✅ starts |
+| Pixel 11 Pro / Pixel 9 Pro XL | ✅ starts |
+| HyperOS (Xiaomi 18 Fold) | ✅ starts |
+| OriginOS 7 | ⚠️ experimental |
+| Infinity-X 4.1 | ✅ starts |
+
+### HONOR Magic V3 / HONOR Magic V2
+Snapdragon 8 Gen 3 / 8 Gen 2 (Foldable)
+
+| System | Status |
+| --- | --- |
+| ColorOS 17 (Find N6) | ✅ starts |
+| Pixel 11 Fold | ✅ starts |
+| HyperOS (Xiaomi 18 Fold) | ✅ starts |
+| Nothing OS 5.0 | ✅ starts |
+
+### HONOR 300 Pro / HONOR 200 Pro / HONOR X9b / HONOR 90
+Snapdragon 8s Gen 3 / 7 Gen 1 / 6 Gen 1
+
+| System | Status |
+| --- | --- |
+| ColorOS 17 (Find X9 Ultra) | ✅ starts |
+| Pixel 9 Pro XL | ✅ starts |
+| Infinity-X 4.1 | ✅ starts |
+| OxygenOS 16 | ✅ starts |
+
+---
+
+## Google Pixel
+
+### Pixel 10 Pro / Pixel 10 Pro XL
 Tensor G5, Android 16 / 17
 
 | System | Status |
@@ -26,7 +71,7 @@ Tensor G5, Android 16 / 17
 | OriginOS 7 | ✅ starts |
 | Infinity-X 4.1 | ✅ starts |
 
-#### Pixel 9 Pro / Pixel 9 Pro XL / Pixel 9
+### Pixel 9 Pro / Pixel 9 Pro XL / Pixel 9
 Tensor G4, Android 16 / 17
 
 | System | Status |
@@ -37,7 +82,7 @@ Tensor G4, Android 16 / 17
 | OriginOS 7 | ⚠️ experimental |
 | Infinity-X 4.1 | ✅ starts |
 
-#### Pixel 9 Pro Fold / Pixel 10 Pro Fold
+### Pixel 9 Pro Fold / Pixel 10 Pro Fold
 Tensor G4 / G5 (Foldable)
 
 | System | Status |
@@ -46,7 +91,7 @@ Tensor G4 / G5 (Foldable)
 | HyperOS (Xiaomi 18 Fold) | ⚠️ experimental |
 | Nothing OS 5.0 | ✅ starts |
 
-#### Pixel 8 / Pixel 8 Pro / Pixel 7 Pro
+### Pixel 8 / Pixel 8 Pro / Pixel 7 Pro
 Tensor G3 / G2
 
 | System | Status |
@@ -57,9 +102,9 @@ Tensor G3 / G2
 
 ---
 
-### Xiaomi / Redmi / POCO
+## Xiaomi / Redmi / POCO
 
-#### Xiaomi 17 / Xiaomi 17 Pro / Xiaomi 17 Ultra
+### Xiaomi 17 / Xiaomi 17 Pro / Xiaomi 17 Ultra
 Snapdragon 8 Elite Gen 5
 
 | System | Status |
@@ -70,7 +115,7 @@ Snapdragon 8 Elite Gen 5
 | OriginOS 7 | ✅ starts |
 | Infinity-X 4.1 | ✅ starts |
 
-#### Xiaomi 15 / Xiaomi 15 Ultra
+### Xiaomi 15 / Xiaomi 15 Ultra
 Snapdragon 8 Elite
 
 | System | Status |
@@ -81,7 +126,7 @@ Snapdragon 8 Elite
 | OriginOS 7 | ✅ starts |
 | Infinity-X 4.1 | ✅ starts |
 
-#### Xiaomi Mix Fold 4
+### Xiaomi Mix Fold 4
 Snapdragon 8 Gen 3 (Foldable)
 
 | System | Status |
@@ -90,7 +135,7 @@ Snapdragon 8 Gen 3 (Foldable)
 | Pixel 11 Fold | ⚠️ experimental |
 | Nothing OS 5.0 | ✅ starts |
 
-#### Redmi Note 14 Pro / Redmi Note 13 Pro / POCO F7 / POCO F6 / POCO X7 Pro
+### Redmi Note 14 Pro / Redmi Note 13 Pro / POCO F7 / POCO F6 / POCO X7 Pro
 Snapdragon / MediaTek Dimensity
 
 | System | Status |
@@ -103,9 +148,9 @@ Snapdragon / MediaTek Dimensity
 
 ---
 
-### OnePlus & OPPO
+## OnePlus & OPPO
 
-#### OnePlus 15 / OnePlus 13 / OnePlus 12 / OnePlus 13R
+### OnePlus 15 / OnePlus 13 / OnePlus 12 / OnePlus 13R
 Snapdragon 8 Elite Gen 5 / 8 Elite / 8 Gen 3
 
 | System | Status |
@@ -117,7 +162,7 @@ Snapdragon 8 Elite Gen 5 / 8 Elite / 8 Gen 3
 | OriginOS 7 | ✅ starts |
 | Infinity-X 4.1 | ✅ starts |
 
-#### OnePlus Open / OPPO Find N5
+### OnePlus Open / OPPO Find N5
 Snapdragon (Foldable)
 
 | System | Status |
@@ -127,7 +172,7 @@ Snapdragon (Foldable)
 | HyperOS (Xiaomi 18 Fold) | ⚠️ experimental |
 | Nothing OS 5.0 | ✅ starts |
 
-#### OPPO Find X9 Pro / Find X8 Pro / Reno 12
+### OPPO Find X9 Pro / Find X8 Pro / Reno 12
 MediaTek Dimensity / Snapdragon
 
 | System | Status |
@@ -139,9 +184,9 @@ MediaTek Dimensity / Snapdragon
 
 ---
 
-### Nothing, vivo, Motorola & Realme
+## Nothing, vivo, Motorola & Realme
 
-#### Nothing Phone (3) / Nothing Phone (2) / Nothing Phone (2a)
+### Nothing Phone (3) / Nothing Phone (2) / Nothing Phone (2a)
 Snapdragon / MediaTek Dimensity
 
 | System | Status |
@@ -152,7 +197,7 @@ Snapdragon / MediaTek Dimensity
 | OriginOS 7 | ⚠️ experimental |
 | Infinity-X 4.1 | ✅ starts |
 
-#### vivo X200 Pro / vivo X Fold 4 / vivo V40
+### vivo X200 Pro / vivo X Fold 4 / vivo V40
 MediaTek Dimensity / Snapdragon
 
 | System | Status |
@@ -161,7 +206,7 @@ MediaTek Dimensity / Snapdragon
 | Pixel 11 Fold | ⚠️ experimental |
 | OxygenOS 16 | ✅ starts |
 
-#### Motorola Edge 50 Ultra / Edge 50 Pro / Edge 40 & Realme GT 6
+### Motorola Edge 50 Ultra / Edge 50 Pro / Edge 40 & Realme GT 6
 Snapdragon / MediaTek
 
 | System | Status |

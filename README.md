@@ -1,46 +1,96 @@
-# OneOS All Phones: another Android, next to your stock OS. Nothing flashed.
+<div align="center">
 
-<p align="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark-2x.png">
+  <source media="(prefers-color-scheme: light)" srcset="images/banner-light-2x.png">
+  <img alt="OneOS All Phones" src="images/banner-dark-2x.png" width="100%">
+</picture>
+
+# OneOS All Phones
+
+**Another Android, next to your stock OS. Nothing flashed.**
+
+<p>
   <img alt="Status: experimental" src="https://img.shields.io/badge/status-experimental-D97706?style=flat-square&labelColor=2B3445">
   <img alt="Android 16 / 17" src="https://img.shields.io/badge/Android-16%20%2F%2017-1C5FD6?style=flat-square&labelColor=2B3445">
   <img alt="Devices: All Phones" src="https://img.shields.io/badge/Devices-All%20Phones-10B981?style=flat-square&labelColor=2B3445">
+  <img alt="HONOR Supported" src="https://img.shields.io/badge/HONOR-Supported-0EA5E9?style=flat-square&labelColor=2B3445">
   <img alt="Root: KernelSU / Magisk / APatch" src="https://img.shields.io/badge/root-KernelSU%20%7C%20Magisk%20%7C%20APatch-1C5FD6?style=flat-square&labelColor=2B3445">
 </p>
 
-**OneOS All Phones** runs a second Android system next to your phone's stock OS (One UI, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone**—without flashing anything. Your stock system stays installed; the guest system lives in a folder on the phone and starts on your device's kernel as a container with its own `zygote` and `system_server`. You switch from the OneOS app and come back with **Back to Host OS** (the OneOS app inside the other system) or by holding **Volume Up + Volume Down for 3 seconds**.
+</div>
+
+**OneOS All Phones** runs a second Android system next to your phone's stock OS (One UI, MagicOS, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone**—without flashing anything. Your stock system stays installed; the guest system lives in a folder on the phone and starts on your device's kernel as a container with its own `zygote` and `system_server`. You switch from the OneOS app and come back with **Back to Host OS** (the OneOS app inside the other system) or by holding **Volume Up + Volume Down for 3 seconds**.
 
 OneOS started from [OneLineage](https://github.com/WeWaffles/OneLineage) by WeWaffles and [OneOS](https://github.com/fahadalijaved/OneOS), and builds its guest images with MysticGSI. See [Credits](#credits).
 
 ---
 
+## UI Showcase
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/images/redesign/cover-picker.png" alt="Adaptive System Picker" width="240"><br>
+      <b>Adaptive System Picker</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/images/redesign/cover-preboot.png" alt="Pre-Boot & Compatibility Checks" width="240"><br>
+      <b>Pre-Boot Checks</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/images/redesign/cover-settings.png" alt="Settings & Advanced Controls" width="240"><br>
+      <b>Settings & Controls</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/images/redesign/inner-picker.png" alt="Inner Display Picker" width="360"><br>
+      <b>Foldable / Tablet Adaptive Picker</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/images/redesign/inner-preboot.png" alt="Inner Pre-Boot View" width="360"><br>
+      <b>Foldable Pre-Boot & Root Controls</b>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/images/redesign/cover-verbose.png" alt="Verbose Boot Handoff" width="260">
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/images/redesign/oneos-icon.png" alt="OneOS Icon" width="140">
+</p>
+
+---
+
 ## Warning
 
-Experimental. It can break your phone's data. Do not try this unless you know what you are doing. OneOS replaces core parts of a running system as root. Guards keep the guest away from your host OS data and lock-screen hardware slots, but untested phones and images can fail in new ways. You must back up your accounts and data first, and remove the screen lock (PIN, pattern, password, fingerprint, face) before switching. Only use a phone you can afford to reset. Nothing here is supported by Samsung, Google, Xiaomi, OPPO, OnePlus, vivo, Nothing, or Motorola.
+Experimental. It can break your phone's data. Do not try this unless you know what you are doing. OneOS replaces core parts of a running system as root. Guards keep the guest away from your host OS data and lock-screen hardware slots, but untested phones and images can fail in new ways. You must back up your accounts and data first, and remove the screen lock (PIN, pattern, password, fingerprint, face) before switching. Only use a phone you can afford to reset. Nothing here is supported by Samsung, HONOR, Google, Xiaomi, OPPO, OnePlus, vivo, Nothing, or Motorola.
 
 ---
 
 ## Status
 
-**Version 0.5.61 (All Phones).** Supports **all rooted Android phones** across **Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), or Google Tensor chips on Android 16 or Android 17. Root is required (KernelSU, Magisk, or APatch).
+**Version 0.5.61 (All Phones).** Supports **all rooted Android phones** across **HONOR, Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), or Google Tensor chips on Android 16 or Android 17. Root is required (KernelSU, Magisk, or APatch).
 
-**Is your phone on the list?** [docs/devices.md](docs/devices.md) lists phones across all brands and what testers reported for each guest system. Per-version feature comparisons are in [docs/compatibility.md](docs/compatibility.md).
+**Is your phone on the list?** [docs/devices.md](docs/devices.md) lists phones across all brands (including HONOR) and what testers reported for each guest system. Per-version feature comparisons are in [docs/compatibility.md](docs/compatibility.md).
 
 ### Guest Systems & Supported Phones (All Brands)
 
 | Guest system | Home screen reached on (All Phones) |
 | --- | --- |
-| **ColorOS 17 (Find N6 build)** | **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8, Z Fold7, Z Fold6, Z Fold5 · **Google:** Pixel 9 Pro Fold, Pixel 10 Pro Fold · **OnePlus:** OnePlus Open · **OPPO:** Find N5 · **Xiaomi:** Mix Fold 4 |
-| **ColorOS 17 (Find X9 Ultra IN global build)** | **Samsung:** Galaxy S26/S25/S24/S23 series, Z Flip7/6/5, A57/A56/A55/A54/A36/A35/A34/A27/A26/A17/A16/A15/A07 · **Google:** Pixel 10 Pro, Pixel 9 Pro, Pixel 8 Pro · **Xiaomi:** Xiaomi 17, 15, Redmi Note 14 Pro, Redmi Note 13 Pro · **OnePlus:** OnePlus 15, 13, 12 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
-| **Pixel 11 Fold** | **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8 · **OnePlus:** OnePlus Open · **Xiaomi:** Mix Fold 4 · **vivo:** X Fold 4 |
-| **Pixel 11 Pro** | **Samsung:** Galaxy S26 Ultra, S26+ (Snapdragon & Exynos) · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9 Pro, Find X8 Pro · **Nothing:** Phone (3) |
-| **Pixel 9 Pro XL** | **Samsung:** Galaxy S25 Ultra/S25, S24 Ultra/S24/S24 FE, S23 series, Z Flip5, A57, A56 · **Xiaomi:** Xiaomi 15, Redmi Note 13 Pro, POCO F7/F6 · **OnePlus:** OnePlus 13R, 12 · **Motorola:** Edge 50 Pro |
-| **Infinity-X 4.1** | **Samsung:** Galaxy S26/S25/S24/S23, Z Fold6, Z Flip5, A-series · **Google:** Pixel 9, Pixel 8 · **Xiaomi:** Xiaomi 15, Redmi Note 14/13, POCO X7/X6 Pro · **OnePlus:** OnePlus 13, 12R · **Nothing:** Phone (3), Phone (2a) · **Realme:** GT 6 |
-| **HyperOS (Xiaomi 18 Fold)** | **Samsung:** Galaxy Z Fold8/Fold7, S26/S25/S24/S23, Z Flip5, A-series · **Google:** Pixel 10 Pro, Pixel 9 Pro · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9, Find X8 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
-| **Nothing OS 5.0** | **Samsung:** Galaxy Z Fold8 Ultra/Fold7/Fold6, S26/S25/S24 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17, 15, POCO F7 Pro · **OnePlus:** OnePlus 13, 12 · **OPPO:** Find X9 |
-| **OriginOS 7** | **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) |
-| **OxygenOS 16 (Android 16)** | **Samsung:** Galaxy S22 series, S23 FE, A34 5G, A24, A15, M55s, A16 5G · **Google:** Pixel 8, Pixel 7 Pro · **Xiaomi:** Xiaomi 14, Redmi Note 13 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 |
+| **ColorOS 17 (Find N6 build)** | **HONOR:** Magic V3, Magic V2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8, Z Fold7, Z Fold6, Z Fold5 · **Google:** Pixel 9 Pro Fold, Pixel 10 Pro Fold · **OnePlus:** OnePlus Open · **OPPO:** Find N5 · **Xiaomi:** Mix Fold 4 |
+| **ColorOS 17 (Find X9 Ultra IN global build)** | **HONOR:** Magic7 Pro, Magic7, Magic6 Pro, HONOR 300 Pro, HONOR 200 Pro · **Samsung:** Galaxy S26/S25/S24/S23 series, Z Flip7/6/5, A-series · **Google:** Pixel 10 Pro, Pixel 9 Pro, Pixel 8 Pro · **Xiaomi:** Xiaomi 17, 15, Redmi Note 14/13 Pro · **OnePlus:** OnePlus 15, 13, 12 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
+| **Pixel 11 Fold** | **HONOR:** Magic V3, Magic V2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8 · **OnePlus:** OnePlus Open · **Xiaomi:** Mix Fold 4 · **vivo:** X Fold 4 |
+| **Pixel 11 Pro** | **HONOR:** Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy S26 Ultra, S26+ · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9 Pro, Find X8 Pro · **Nothing:** Phone (3) |
+| **Pixel 9 Pro XL** | **HONOR:** HONOR 200 Pro, Magic6 Pro · **Samsung:** Galaxy S25/S24/S23 series, Z Flip5, A57, A56 · **Xiaomi:** Xiaomi 15, Redmi Note 13 Pro, POCO F7/F6 · **OnePlus:** OnePlus 13R, 12 · **Motorola:** Edge 50 Pro |
+| **Infinity-X 4.1** | **HONOR:** Magic7, HONOR 200 Pro, HONOR X9b · **Samsung:** Galaxy S26/S25/S24/S23, Z Fold6, Z Flip5, A-series · **Google:** Pixel 9, Pixel 8 · **Xiaomi:** Xiaomi 15, Redmi Note 14/13, POCO X7/X6 Pro · **OnePlus:** OnePlus 13, 12R · **Nothing:** Phone (3), Phone (2a) · **Realme:** GT 6 |
+| **HyperOS (Xiaomi 18 Fold)** | **HONOR:** Magic7 Pro, Magic V3, Magic6 Pro · **Samsung:** Galaxy Z Fold8/Fold7, S26/S25/S24/S23, Z Flip5, A-series · **Google:** Pixel 10 Pro, Pixel 9 Pro · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9, Find X8 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
+| **Nothing OS 5.0** | **HONOR:** Magic7 Pro, Magic V3 · **Samsung:** Galaxy Z Fold8 Ultra/Fold7/Fold6, S26/S25/S24 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17, 15, POCO F7 Pro · **OnePlus:** OnePlus 13, 12 · **OPPO:** Find X9 |
+| **OriginOS 7** | **HONOR:** Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) |
+| **OxygenOS 16 (Android 16)** | **HONOR:** HONOR X9b, HONOR 90 · **Samsung:** Galaxy S22 series, S23 FE, A34/A24/A15, M55s, A16 5G · **Google:** Pixel 8, Pixel 7 Pro · **Xiaomi:** Xiaomi 14, Redmi Note 13 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 |
 
-> **All-Phones Universal Mode:** Any rooted Android 16 or Android 17 device (including non-Samsung devices from Google, Xiaomi, Redmi, POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony) can run compatible GSI guest systems using generic binder/HAL bridges. Untested models show a warning before switching.
+> **All-Phones Universal Mode:** Any rooted Android 16 or Android 17 device (including HONOR MagicOS, Samsung One UI, Google Pixel, Xiaomi HyperOS, OnePlus OxygenOS, OPPO ColorOS, vivo OriginOS, Nothing OS, Motorola, Realme, and Sony) can run compatible GSI guest systems using generic binder/HAL bridges. Untested models show a warning before switching.
 
 ---
 
