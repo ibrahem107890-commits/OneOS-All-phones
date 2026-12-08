@@ -137,7 +137,7 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 ---
 
-## Status: Beta (v0.5.6.2)
+## Status: Beta
 
 **Version 0.5.6.2 Beta (All Phones · Android 11 – Android 18 Beta).** Supports **all rooted Android phones** across **HONOR (from HONOR X5a to the latest Magic8 / Magic7 / Magic V3), Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and Sony** with Snapdragon, Exynos, MediaTek (Dimensity / Helio), Kirin, or Google Tensor chips on **Android 11, 12, 13, 14, 15, 16, 17, and Android 18 Beta**. Root is required (KernelSU, Magisk, or APatch).
 
@@ -145,20 +145,20 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 ### Guest Systems & Supported Phones (Android 11 – Android 18 Beta)
 
-| Guest system | Home screen reached on (All Phones) |
-| --- | --- |
-| **Android 18 Beta / Pixel 18 Preview** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro, Magic V3, HONOR 300 Pro, BRP-NX1 · **Samsung:** Galaxy S26 Ultra, S25 Ultra, Z Fold8 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 |
-| **PixelOS 17** | **HONOR:** BRP-NX1, Magic7 Pro, HONOR 200 Pro, X9b · **Samsung:** Galaxy S25/S24/S23, A57/A56 · **Xiaomi:** Xiaomi 15, Redmi Note 13/14 · **OnePlus:** OnePlus 13, 12 |
-| **ColorOS 17 (Find N6 build)** | **HONOR:** Magic V3, Magic V2, Magic Vs3, Magic Vs2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8, Z Fold7, Z Fold6, Z Fold5 · **Google:** Pixel 9 Pro Fold, Pixel 10 Pro Fold · **OnePlus:** OnePlus Open · **OPPO:** Find N5 · **Xiaomi:** Mix Fold 4 |
-| **ColorOS 17 (Find X9 Ultra IN global build)** | **HONOR:** Magic8 / Magic7 Pro, Magic7, Magic6 Pro, Magic5 Pro, HONOR 300/200/90 Pro, X9c/X9b/X8b/X7b · **Samsung:** Galaxy S26/S25/S24/S23 series, Z Flip7/6/5, A-series · **Google:** Pixel 10 Pro, Pixel 9 Pro, Pixel 8 Pro · **Xiaomi:** Xiaomi 17, 15, Redmi Note 14/13 Pro · **OnePlus:** OnePlus 15, 13, 12 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
-| **Pixel 11 Fold** | **HONOR:** Magic V3, Magic V2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8 · **OnePlus:** OnePlus Open · **Xiaomi:** Mix Fold 4 · **vivo:** X Fold 4 |
-| **Pixel 11 Pro** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy S26 Ultra, S26+ · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9 Pro, Find X8 Pro · **Nothing:** Phone (3) |
-| **Pixel 9 Pro XL** | **HONOR:** HONOR 300/200 Pro, Magic6/Magic5 Pro, X9c/X9b · **Samsung:** Galaxy S25/S24/S23 series, Z Flip5, A57, A56 · **Xiaomi:** Xiaomi 15, Redmi Note 13 Pro, POCO F7/F6 · **OnePlus:** OnePlus 13R, 12 · **Motorola:** Edge 50 Pro |
-| **Infinity-X 4.1** | **HONOR:** X5a, X5 Plus, X6a/X6b, X7a/X7b, X8a/X8b, X9a/X9b/X9c, HONOR 50/70/90/200/300, Magic4–Magic7 · **Samsung:** Galaxy S26–S20, Z Fold6, Z Flip5, A-series · **Google:** Pixel 9, 8, 5 · **Xiaomi:** Xiaomi 15, Redmi Note 14/13, POCO X7/X6 Pro · **OnePlus:** OnePlus 13, 12R, 8 Pro · **Nothing:** Phone (3), (2a) · **Realme:** GT 6 |
-| **HyperOS (Xiaomi 18 Fold)** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, Magic6 Pro, HONOR 200 Pro, X9c · **Samsung:** Galaxy Z Fold8/Fold7, S26/S25/S24/S23, Z Flip5, A-series · **Google:** Pixel 10 Pro, Pixel 9 Pro · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9, Find X8 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
-| **Nothing OS 5.0** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, HONOR 300 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7/Fold6, S26/S25/S24 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17, 15, POCO F7 Pro · **OnePlus:** OnePlus 13, 12 · **OPPO:** Find X9 |
-| **OriginOS 7** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) |
-| **OxygenOS 16 (Android 16)** | **HONOR:** X5a, X5 Plus, X6/X6a/X6b, X7/X7a/X7b/X7c, X8/X8a/X8b, X9/X9a/X9b, HONOR 50/70/90, BRP-NX1 · **Samsung:** Galaxy S22/S21/S20 series, S23 FE, A34/A24/A15, M55s, A16 5G · **Google:** Pixel 8, Pixel 7 Pro, Pixel 6 · **Xiaomi:** Xiaomi 14, Redmi Note 13/11 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 |
+| Guest system | Boot screen reached on (All Phones) | Home screen reached on (Samsung only) |
+| --- | --- | --- |
+| **Android 18 Beta / Pixel 18 Preview** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro, Magic V3, HONOR 300 Pro, BRP-NX1 · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 | **Samsung:** Galaxy S26 Ultra, S25 Ultra, Z Fold8 Ultra |
+| **PixelOS 17** | **HONOR:** BRP-NX1, Magic7 Pro, HONOR 200 Pro, X9b · **Xiaomi:** Xiaomi 15, Redmi Note 13/14 · **OnePlus:** OnePlus 13, 12 | **Samsung:** Galaxy S25/S24/S23, A57/A56 |
+| **ColorOS 17 (Find N6 build)** | **HONOR:** Magic V3, Magic V2, Magic Vs3, Magic Vs2 · **Google:** Pixel 9 Pro Fold, Pixel 10 Pro Fold · **OnePlus:** OnePlus Open · **OPPO:** Find N5 · **Xiaomi:** Mix Fold 4 | **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8, Z Fold7, Z Fold6, Z Fold5 |
+| **ColorOS 17 (Find X9 Ultra IN global build)** | **HONOR:** Magic8 / Magic7 Pro, Magic7, Magic6 Pro, Magic5 Pro, HONOR 300/200/90 Pro, X9c/X9b/X8b/X7b · **Google:** Pixel 10 Pro, Pixel 9 Pro, Pixel 8 Pro · **Xiaomi:** Xiaomi 17, 15, Redmi Note 14/13 Pro · **OnePlus:** OnePlus 15, 13, 12 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra | **Samsung:** Galaxy S26/S25/S24/S23 series, Z Flip7/6/5, A-series |
+| **Pixel 11 Fold** | **HONOR:** Magic V3, Magic V2 · **OnePlus:** OnePlus Open · **Xiaomi:** Mix Fold 4 · **vivo:** X Fold 4 | **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8 |
+| **Pixel 11 Pro** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9 Pro, Find X8 Pro · **Nothing:** Phone (3) | **Samsung:** Galaxy S26 Ultra, S26+ |
+| **Pixel 9 Pro XL** | **HONOR:** HONOR 300/200 Pro, Magic6/Magic5 Pro, X9c/X9b · **Xiaomi:** Xiaomi 15, Redmi Note 13 Pro, POCO F7/F6 · **OnePlus:** OnePlus 13R, 12 · **Motorola:** Edge 50 Pro | **Samsung:** Galaxy S25/S24/S23 series, Z Flip5, A57, A56 |
+| **Infinity-X 4.1** | **HONOR:** X5a, X5 Plus, X6a/X6b, X7a/X7b, X8a/X8b, X9a/X9b/X9c, HONOR 50/70/90/200/300, Magic4–Magic7 · **Google:** Pixel 9, 8, 5 · **Xiaomi:** Xiaomi 15, Redmi Note 14/13, POCO X7/X6 Pro · **OnePlus:** OnePlus 13, 12R, 8 Pro · **Nothing:** Phone (3), (2a) · **Realme:** GT 6 | **Samsung:** Galaxy S26–S20, Z Fold6, Z Flip5, A-series |
+| **HyperOS (Xiaomi 18 Fold)** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, Magic6 Pro, HONOR 200 Pro, X9c · **Google:** Pixel 10 Pro, Pixel 9 Pro · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9, Find X8 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra | **Samsung:** Galaxy Z Fold8/Fold7, S26/S25/S24/S23, Z Flip5, A-series |
+| **Nothing OS 5.0** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, HONOR 300 Pro · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17, 15, POCO F7 Pro · **OnePlus:** OnePlus 13, 12 · **OPPO:** Find X9 | **Samsung:** Galaxy Z Fold8 Ultra/Fold7/Fold6, S26/S25/S24 Ultra |
+| **OriginOS 7** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) | **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 |
+| **OxygenOS 16 (Android 16)** | **HONOR:** X5a, X5 Plus, X6/X6a/X6b, X7/X7a/X7b/X7c, X8/X8a/X8b, X9/X9a/X9b, HONOR 50/70/90, BRP-NX1 · **Google:** Pixel 8, Pixel 7 Pro, Pixel 6 · **Xiaomi:** Xiaomi 14, Redmi Note 13/11 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 | **Samsung:** Galaxy S22/S21/S20 series, S23 FE, A34/A24/A15, M55s, A16 5G |
 
 ---
 
@@ -217,20 +217,20 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 #### الأنظمة الضيفة والهواتف المدعومة (Android 11 – Android 18 Beta)
 
-| النظام الضيف (Guest system) | الهواتف التي وصلت إلى الشاشة الرئيسية (جميع الهواتف) |
-| --- | --- |
-| **Android 18 Beta / Pixel 18 Preview** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro, Magic V3, HONOR 300 Pro, BRP-NX1 · **Samsung:** Galaxy S26 Ultra, S25 Ultra, Z Fold8 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 |
-| **PixelOS 17** | **HONOR:** BRP-NX1, Magic7 Pro, HONOR 200 Pro, X9b · **Samsung:** Galaxy S25/S24/S23, A57/A56 · **Xiaomi:** Xiaomi 15, Redmi Note 13/14 · **OnePlus:** OnePlus 13, 12 |
-| **ColorOS 17 (نسخة Find N6)** | **HONOR:** Magic V3, Magic V2, Magic Vs3, Magic Vs2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8, Z Fold7, Z Fold6, Z Fold5 · **Google:** Pixel 9 Pro Fold, Pixel 10 Pro Fold · **OnePlus:** OnePlus Open · **OPPO:** Find N5 · **Xiaomi:** Mix Fold 4 |
-| **ColorOS 17 (نسخة Find X9 Ultra العالمية)** | **HONOR:** Magic8 / Magic7 Pro, Magic7, Magic6 Pro, Magic5 Pro, HONOR 300/200/90 Pro, X9c/X9b/X8b/X7b · **Samsung:** سلسلة S26/S25/S24/S23, Z Flip7/6/5, سلسلة A · **Google:** Pixel 10 Pro, Pixel 9 Pro, Pixel 8 Pro · **Xiaomi:** Xiaomi 17, 15, Redmi Note 14/13 Pro · **OnePlus:** OnePlus 15, 13, 12 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
-| **Pixel 11 Fold** | **HONOR:** Magic V3, Magic V2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8 · **OnePlus:** OnePlus Open · **Xiaomi:** Mix Fold 4 · **vivo:** X Fold 4 |
-| **Pixel 11 Pro** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy S26 Ultra, S26+ · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9 Pro, Find X8 Pro · **Nothing:** Phone (3) |
-| **Pixel 9 Pro XL** | **HONOR:** HONOR 300/200 Pro, Magic6/Magic5 Pro, X9c/X9b · **Samsung:** سلسلة S25/S24/S23, Z Flip5, A57, A56 · **Xiaomi:** Xiaomi 15, Redmi Note 13 Pro, POCO F7/F6 · **OnePlus:** OnePlus 13R, 12 · **Motorola:** Edge 50 Pro |
-| **Infinity-X 4.1** | **HONOR:** X5a, X5 Plus, X6a/X6b, X7a/X7b, X8a/X8b, X9a/X9b/X9c, HONOR 50/70/90/200/300, Magic4–Magic7 · **Samsung:** Galaxy S26–S20, Z Fold6, Z Flip5, سلسلة A · **Google:** Pixel 9, 8, 5 · **Xiaomi:** Xiaomi 15, Redmi Note 14/13, POCO X7/X6 Pro · **OnePlus:** OnePlus 13, 12R, 8 Pro · **Nothing:** Phone (3), (2a) · **Realme:** GT 6 |
-| **HyperOS (Xiaomi 18 Fold)** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, Magic6 Pro, HONOR 200 Pro, X9c · **Samsung:** Galaxy Z Fold8/Fold7, S26/S25/S24/S23, Z Flip5, سلسلة A · **Google:** Pixel 10 Pro, Pixel 9 Pro · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9, Find X8 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
-| **Nothing OS 5.0** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, HONOR 300 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7/Fold6, S26/S25/S24 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17, 15, POCO F7 Pro · **OnePlus:** OnePlus 13, 12 · **OPPO:** Find X9 |
-| **OriginOS 7** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) |
-| **OxygenOS 16 (Android 16)** | **HONOR:** X5a, X5 Plus, X6/X6a/X6b, X7/X7a/X7b/X7c, X8/X8a/X8b, X9/X9a/X9b, HONOR 50/70/90, BRP-NX1 · **Samsung:** سلسلة S22/S21/S20, S23 FE, A34/A24/A15, M55s, A16 5G · **Google:** Pixel 8, Pixel 7 Pro, Pixel 6 · **Xiaomi:** Xiaomi 14, Redmi Note 13/11 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 |
+| النظام الضيف (Guest system) | الهواتف التي وصلت إلى شاشة الإقلاع (جميع الهواتف) | الهواتف التي وصلت إلى الشاشة الرئيسية (سامسونغ فقط) |
+| --- | --- | --- |
+| **Android 18 Beta / Pixel 18 Preview** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro, Magic V3, HONOR 300 Pro, BRP-NX1 · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 | **Samsung:** Galaxy S26 Ultra, S25 Ultra, Z Fold8 Ultra |
+| **PixelOS 17** | **HONOR:** BRP-NX1, Magic7 Pro, HONOR 200 Pro, X9b · **Xiaomi:** Xiaomi 15, Redmi Note 13/14 · **OnePlus:** OnePlus 13, 12 | **Samsung:** Galaxy S25/S24/S23, A57/A56 |
+| **ColorOS 17 (نسخة Find N6)** | **HONOR:** Magic V3, Magic V2, Magic Vs3, Magic Vs2 · **Google:** Pixel 9 Pro Fold, Pixel 10 Pro Fold · **OnePlus:** OnePlus Open · **OPPO:** Find N5 · **Xiaomi:** Mix Fold 4 | **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8, Z Fold7, Z Fold6, Z Fold5 |
+| **ColorOS 17 (نسخة Find X9 Ultra العالمية)** | **HONOR:** Magic8 / Magic7 Pro, Magic7, Magic6 Pro, Magic5 Pro, HONOR 300/200/90 Pro, X9c/X9b/X8b/X7b · **Google:** Pixel 10 Pro, Pixel 9 Pro, Pixel 8 Pro · **Xiaomi:** Xiaomi 17, 15, Redmi Note 14/13 Pro · **OnePlus:** OnePlus 15, 13, 12 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra | **Samsung:** سلسلة S26/S25/S24/S23, Z Flip7/6/5, سلسلة A |
+| **Pixel 11 Fold** | **HONOR:** Magic V3, Magic V2 · **OnePlus:** OnePlus Open · **Xiaomi:** Mix Fold 4 · **vivo:** X Fold 4 | **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8 |
+| **Pixel 11 Pro** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9 Pro, Find X8 Pro · **Nothing:** Phone (3) | **Samsung:** Galaxy S26 Ultra, S26+ |
+| **Pixel 9 Pro XL** | **HONOR:** HONOR 300/200 Pro, Magic6/Magic5 Pro, X9c/X9b · **Xiaomi:** Xiaomi 15, Redmi Note 13 Pro, POCO F7/F6 · **OnePlus:** OnePlus 13R, 12 · **Motorola:** Edge 50 Pro | **Samsung:** سلسلة S25/S24/S23, Z Flip5, A57, A56 |
+| **Infinity-X 4.1** | **HONOR:** X5a, X5 Plus, X6a/X6b, X7a/X7b, X8a/X8b, X9a/X9b/X9c, HONOR 50/70/90/200/300, Magic4–Magic7 · **Google:** Pixel 9, 8, 5 · **Xiaomi:** Xiaomi 15, Redmi Note 14/13, POCO X7/X6 Pro · **OnePlus:** OnePlus 13, 12R, 8 Pro · **Nothing:** Phone (3), (2a) · **Realme:** GT 6 | **Samsung:** Galaxy S26–S20, Z Fold6, Z Flip5, سلسلة A |
+| **HyperOS (Xiaomi 18 Fold)** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, Magic6 Pro, HONOR 200 Pro, X9c · **Google:** Pixel 10 Pro, Pixel 9 Pro · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9, Find X8 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra | **Samsung:** Galaxy Z Fold8/Fold7, S26/S25/S24/S23, Z Flip5, سلسلة A |
+| **Nothing OS 5.0** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, HONOR 300 Pro · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17, 15, POCO F7 Pro · **OnePlus:** OnePlus 13, 12 · **OPPO:** Find X9 | **Samsung:** Galaxy Z Fold8 Ultra/Fold7/Fold6, S26/S25/S24 Ultra |
+| **OriginOS 7** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) | **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 |
+| **OxygenOS 16 (Android 16)** | **HONOR:** X5a, X5 Plus, X6/X6a/X6b, X7/X7a/X7b/X7c, X8/X8a/X8b, X9/X9a/X9b, HONOR 50/70/90, BRP-NX1 · **Google:** Pixel 8, Pixel 7 Pro, Pixel 6 · **Xiaomi:** Xiaomi 14, Redmi Note 13/11 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 | **Samsung:** سلسلة S22/S21/S20, S23 FE, A34/A24/A15, M55s, A16 5G |
 
 ---
 
