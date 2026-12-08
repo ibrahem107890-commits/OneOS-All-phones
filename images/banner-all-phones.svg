@@ -1,81 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0E1A33"/>
+      <stop offset="100%" stop-color="#172554"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#10B981"/>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
     </linearGradient>
-    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    <linearGradient id="iconGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F8DF7"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
   </defs>
+  <rect width="1200" height="340" rx="20" fill="url(#bgGrad)"/>
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="18.5" fill="none" stroke="#1E3A8A" stroke-width="2"/>
+  <circle cx="990" cy="70" r="150" fill="#2563EB" opacity="0.12"/>
+  <circle cx="1110" cy="260" r="190" fill="#06B6D4" opacity="0.10"/>
 
-  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-  <circle cx="150" cy="60" r="180" fill="#38BDF8" opacity="0.07"/>
-  <circle cx="1050" cy="300" r="220" fill="#6366F1" opacity="0.09"/>
-  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#accent)"/>
+  <!-- App Icon -->
+  <rect x="52" y="46" width="68" height="68" rx="18" fill="url(#iconGrad)"/>
+  <rect x="65" y="59" width="14" height="42" rx="4" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="83" y="57" width="24" height="46" rx="6" fill="#FFFFFF"/>
 
-  <!-- Left Title Block -->
-  <rect x="56" y="48" width="96" height="30" rx="15" fill="#1C5FD6"/>
-  <text x="104" y="68" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">BETA</text>
+  <!-- Title & Tagline -->
+  <text x="138" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">OneOS — All Phones</text>
+  <rect x="560" y="56" width="112" height="34" rx="17" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="616" y="79" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FBBF24">BETA MODE</text>
 
-  <rect x="164" y="48" width="210" height="30" rx="15" fill="#0F766E"/>
-  <text x="269" y="68" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#ECFEFF" text-anchor="middle">Android 11 → 18 Beta</text>
+  <text x="52" y="152" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="500" fill="#BFDBFE">Universal Multi-OS Switcher &amp; Custom ROM Manager for All Android Devices</text>
 
-  <text x="56" y="138" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="54" font-weight="800" fill="#F8FAFC">OneOS All Phones</text>
-  <text x="56" y="178" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20" fill="#94A3B8">Run a second Android OS next to your stock system. Nothing flashed.</text>
+  <!-- Feature Pills -->
+  <rect x="52" y="180" width="278" height="40" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="191" y="206" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">All Phones • Not Samsung Only</text>
 
-  <!-- Brand Pills -->
-  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600">
-    <rect x="56" y="214" width="160" height="34" rx="10" fill="#1E293B" stroke="#0EA5E9" stroke-width="1.2"/>
-    <text x="136" y="236" fill="#38BDF8" text-anchor="middle">HONOR X5a – Magic8</text>
+  <rect x="344" y="180" width="320" height="40" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="504" y="206" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#93C5FD">HONOR X5a to Latest Models</text>
 
-    <rect x="228" y="214" width="120" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
-    <text x="288" y="236" fill="#E2E8F0" text-anchor="middle">Google Pixel</text>
+  <rect x="678" y="180" width="290" height="40" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="823" y="206" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#67E8F9">Android 11 → Android 18 Beta</text>
 
-    <rect x="360" y="214" width="150" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
-    <text x="435" y="236" fill="#E2E8F0" text-anchor="middle">Xiaomi / POCO</text>
-
-    <rect x="522" y="214" width="135" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
-    <text x="589" y="236" fill="#E2E8F0" text-anchor="middle">OnePlus / OPPO</text>
-
-    <rect x="56" y="262" width="145" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
-    <text x="128" y="284" fill="#E2E8F0" text-anchor="middle">Samsung Galaxy</text>
-
-    <rect x="213" y="262" width="120" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
-    <text x="273" y="284" fill="#E2E8F0" text-anchor="middle">Nothing OS</text>
-
-    <rect x="345" y="262" width="145" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
-    <text x="417" y="284" fill="#E2E8F0" text-anchor="middle">vivo / Motorola</text>
-
-    <rect x="502" y="262" width="155" height="34" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
-    <text x="579" y="284" fill="#34D399" text-anchor="middle">All Rooted Phones</text>
-  </g>
-
-  <!-- Right Side Dual-Phone Graphic -->
-  <rect x="750" y="42" width="180" height="276" rx="26" fill="url(#cardGrad)" stroke="#38BDF8" stroke-width="2"/>
-  <rect x="815" y="54" width="50" height="6" rx="3" fill="#334155"/>
-  <text x="840" y="96" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="middle">HOST OS</text>
-  <text x="840" y="122" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC" text-anchor="middle">MagicOS / One UI</text>
-  <text x="840" y="144" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">Android 11 – 18 Beta</text>
-  <rect x="774" y="172" width="132" height="44" rx="12" fill="#1E293B" stroke="#334155"/>
-  <text x="840" y="199" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle">HONOR / Pixel / All</text>
-  <rect x="774" y="236" width="132" height="40" rx="12" fill="#1C5FD6"/>
-  <text x="840" y="261" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Switch OS ⇄</text>
-
-  <rect x="960" y="42" width="180" height="276" rx="26" fill="url(#cardGrad)" stroke="#10B981" stroke-width="2"/>
-  <rect x="1025" y="54" width="50" height="6" rx="3" fill="#334155"/>
-  <text x="1050" y="96" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#34D399" text-anchor="middle">GUEST OS</text>
-  <text x="1050" y="122" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC" text-anchor="middle">ColorOS / HyperOS</text>
-  <text x="1050" y="144" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">Pixel / Nothing / A18</text>
-  <rect x="984" y="172" width="132" height="44" rx="12" fill="#1E293B" stroke="#334155"/>
-  <text x="1050" y="199" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle">Isolated Container</text>
-  <rect x="984" y="236" width="132" height="40" rx="12" fill="#0F766E"/>
-  <text x="1050" y="261" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Back to Host</text>
+  <!-- Bottom Bar -->
+  <rect x="52" y="246" width="1096" height="48" rx="12" fill="#090D16" fill-opacity="0.75" stroke="#1E293B"/>
+  <text x="72" y="276" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Supported Brands: HONOR • Xiaomi • OnePlus • Pixel • Nothing • Motorola • Realme &amp; Universal AOSP/OEM</text>
+  <rect x="936" y="256" width="196" height="28" rx="14" fill="url(#accentGrad)"/>
+  <text x="1034" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#070B14">Android 11 – 18 Beta Ready</text>
 </svg>

@@ -1,38 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" width="420" height="760">
-  <defs>
-    <linearGradient id="phoneBg2" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#090D16"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500">
+  <rect width="1100" height="500" rx="18" fill="#070A12"/>
+  <rect x="1.5" y="1.5" width="1097" height="497" rx="16.5" fill="none" stroke="#1E293B" stroke-width="2"/>
 
-  <rect x="10" y="10" width="400" height="740" rx="42" fill="url(#phoneBg2)" stroke="#334155" stroke-width="4"/>
-  <circle cx="210" cy="34" r="7" fill="#1E293B"/>
+  <!-- Top Status -->
+  <text x="44" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">OneOS Pre-Boot &amp; Switcher Pipeline</text>
+  <rect x="404" y="28" width="176" height="32" rx="16" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B"/>
+  <text x="492" y="49" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FBBF24">BETA • ALL PHONES</text>
+  <text x="1056" y="50" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#67E8F9">Android 11 – Android 18 Beta</text>
 
-  <text x="36" y="78" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">Pre-Boot Checks</text>
-  <rect x="318" y="56" width="66" height="26" rx="13" fill="#0F766E"/>
-  <text x="351" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">READY</text>
+  <!-- Stage 1 -->
+  <rect x="44" y="92" width="318" height="250" rx="16" fill="#111827" stroke="#334155"/>
+  <circle cx="76" cy="126" r="16" fill="#2563EB"/>
+  <text x="76" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="104" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Device &amp; OS Scan</text>
+  <text x="60" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Detects HONOR (X5a → Latest)</text>
+  <text x="60" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">  &amp; all other Android phones</text>
+  <text x="60" y="222" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Checks Android 11 – 18 Beta</text>
+  <text x="60" y="248" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Verifies lock state &amp; storage</text>
 
-  <!-- Checklist Cards -->
-  <rect x="28" y="106" width="364" height="74" rx="16" fill="#1E293B"/>
-  <text x="48" y="136" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34D399">✓ All-Phones Compatibility</text>
-  <text x="48" y="160" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">HONOR / Pixel / Xiaomi / OnePlus / OPPO / Galaxy</text>
+  <!-- Arrow 1->2 -->
+  <line x1="366" y1="217" x2="396" y2="217" stroke="#3B82F6" stroke-width="3"/>
+  <polygon points="396,210 410,217 396,224" fill="#3B82F6"/>
 
-  <rect x="28" y="194" width="364" height="74" rx="16" fill="#1E293B"/>
-  <text x="48" y="224" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34D399">✓ Android Version Bridge</text>
-  <text x="48" y="248" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Android 11 – Android 18 Beta (APEX &amp; Binder Shims)</text>
+  <!-- Stage 2 -->
+  <rect x="414" y="92" width="318" height="250" rx="16" fill="#111827" stroke="#334155"/>
+  <circle cx="446" cy="126" r="16" fill="#0891B2"/>
+  <text x="446" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="474" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Target Image &amp; Flags</text>
+  <text x="430" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• PixelOS 17, Project Infinity X,</text>
+  <text x="430" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">  Android 18 Dev / Pixel Preview</text>
+  <text x="430" y="222" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Custom ROMs (.img / .img.gz)</text>
+  <text x="430" y="248" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Feature flags &amp; profile check</text>
 
-  <rect x="28" y="282" width="364" height="74" rx="16" fill="#1E293B"/>
-  <text x="48" y="312" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34D399">✓ Root Manager Active</text>
-  <text x="48" y="336" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">KernelSU / Magisk / APatch · Isolated Guest Storage</text>
+  <!-- Arrow 2->3 -->
+  <line x1="736" y1="217" x2="766" y2="217" stroke="#06B6D4" stroke-width="3"/>
+  <polygon points="766,210 780,217 766,224" fill="#06B6D4"/>
 
-  <rect x="28" y="370" width="364" height="74" rx="16" fill="#1E293B"/>
-  <text x="48" y="400" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#38BDF8">✓ Status: Beta Build 0.5.61</text>
-  <text x="48" y="424" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Host OS Data Guarded · Vol Up + Vol Down Return</text>
+  <!-- Stage 3 -->
+  <rect x="784" y="92" width="272" height="250" rx="16" fill="#111827" stroke="#334155"/>
+  <circle cx="816" cy="126" r="16" fill="#16A34A"/>
+  <text x="816" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="844" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Pre-Boot Switch</text>
+  <text x="800" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Stages selected OS profile</text>
+  <text x="800" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Preserves recovery fallback</text>
+  <text x="800" y="222" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94A3B8">• Clean reboot into target OS</text>
 
-  <!-- Boot Action -->
-  <rect x="28" y="620" width="364" height="58" rx="18" fill="#1C5FD6"/>
-  <text x="210" y="655" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">Boot Guest System ➔</text>
-
-  <text x="210" y="706" font-family="system-ui, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">Hold Vol Up + Vol Down 3s to return anytime</text>
+  <!-- Bottom Notice -->
+  <rect x="44" y="372" width="1012" height="88" rx="14" fill="#1E1B18" stroke="#D97706"/>
+  <text x="66" y="404" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#FBBF24">Beta &amp; Safety Note — Universal Mode (All Android Phones)</text>
+  <text x="66" y="434" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#FDE68A">Always back up your data and disable screen lock before switching OS builds across Android 11 – Android 18 Beta.</text>
 </svg>
