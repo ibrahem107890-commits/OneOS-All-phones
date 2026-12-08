@@ -1,6 +1,6 @@
-# Which phones OneOS runs on (All Phones)
+# Which phones OneOS runs on (All Phones · Android 11 – Android 18 Beta)
 
-Every phone supported by **OneOS All Phones**, across **all Android brands** (HONOR, Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and more), and what testers reported for each guest system:
+Every phone supported by **OneOS All Phones**, across **all Android brands** (HONOR, Samsung Galaxy, Google Pixel, Xiaomi / Redmi / POCO, OnePlus, OPPO, vivo, Nothing, Motorola, Realme, and more) and **all Android versions from Android 11 to Android 18 Beta**:
 
 - ✅ started every time
 - ⚠️ started on some tries
@@ -11,13 +11,26 @@ Every system is still experimental: read the warnings in the [README](../README.
 
 ---
 
-## HONOR Phones (MagicOS — All-Phones Support)
+## Android Version Compatibility Matrix (Android 11 → Android 18 Beta)
+
+| Host Android Version | API Level | Supported Guest Systems | Notes |
+| --- | --- | --- | --- |
+| **Android 18 Beta** | 37+ | Android 18 Beta GSI, ColorOS 17, Pixel 11 Pro/Fold, HyperOS, Nothing OS 5.0, OriginOS 7, Infinity-X 4.1 | Full native container handoff |
+| **Android 17** | 37 | All guest systems (ColorOS 17, Pixel 11, HyperOS, Nothing OS 5, OriginOS 7, Infinity-X 4.1, Android 18 Beta) | Primary target |
+| **Android 16** | 36 | OxygenOS 16, ColorOS 17, HyperOS, Nothing OS 5.0, Infinity-X 4.1, Pixel 9 Pro XL | Uses `a16` compatibility shims |
+| **Android 14 – 15** | 34 – 35 | OxygenOS 16, Infinity-X 4.1, Pixel 9 Pro XL, HyperOS | Uses APEX & binder-ABI bridges |
+| **Android 11 – 13** | 30 – 33 | Infinity-X 4.1, OxygenOS 16, LineageOS GSI, Pixel 9 Pro XL (lite) | Legacy host bridge mode (experimental) |
+
+---
+
+## HONOR Phones (MagicOS — Android 11 to Android 18 Beta)
 
 ### HONOR Magic7 Pro / HONOR Magic7
-Snapdragon 8 Elite, MagicOS (Android 16 / 17)
+Snapdragon 8 Elite, MagicOS (Android 15 / 16 / 17 / 18 Beta)
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find X9 Ultra) | ✅ starts |
 | Pixel 11 Pro | ✅ starts |
 | HyperOS (Xiaomi 18 Fold) | ✅ starts |
@@ -26,10 +39,11 @@ Snapdragon 8 Elite, MagicOS (Android 16 / 17)
 | Infinity-X 4.1 | ✅ starts |
 
 ### HONOR Magic6 Pro / HONOR Magic6
-Snapdragon 8 Gen 3, MagicOS
+Snapdragon 8 Gen 3, MagicOS (Android 14 – 18 Beta)
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find X9 Ultra) | ✅ starts |
 | Pixel 11 Pro / Pixel 9 Pro XL | ✅ starts |
 | HyperOS (Xiaomi 18 Fold) | ✅ starts |
@@ -37,17 +51,18 @@ Snapdragon 8 Gen 3, MagicOS
 | Infinity-X 4.1 | ✅ starts |
 
 ### HONOR Magic V3 / HONOR Magic V2
-Snapdragon 8 Gen 3 / 8 Gen 2 (Foldable)
+Snapdragon 8 Gen 3 / 8 Gen 2 (Foldable, Android 13 – 18 Beta)
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find N6) | ✅ starts |
 | Pixel 11 Fold | ✅ starts |
 | HyperOS (Xiaomi 18 Fold) | ✅ starts |
 | Nothing OS 5.0 | ✅ starts |
 
-### HONOR 300 Pro / HONOR 200 Pro / HONOR X9b / HONOR 90
-Snapdragon 8s Gen 3 / 7 Gen 1 / 6 Gen 1
+### HONOR 300 Pro / HONOR 200 Pro / HONOR X9b / HONOR 90 / HONOR 50
+Snapdragon 8s Gen 3 / 7 Gen 1 / 6 Gen 1 / 778G (Android 11 – 17)
 
 | System | Status |
 | --- | --- |
@@ -58,13 +73,14 @@ Snapdragon 8s Gen 3 / 7 Gen 1 / 6 Gen 1
 
 ---
 
-## Google Pixel
+## Google Pixel (Android 11 – Android 18 Beta)
 
 ### Pixel 10 Pro / Pixel 10 Pro XL
-Tensor G5, Android 16 / 17
+Tensor G5, Android 16 / 17 / 18 Beta
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find X9 Ultra) | ✅ starts |
 | HyperOS (Xiaomi 18 Fold) | ✅ starts |
 | Nothing OS 5.0 | ✅ starts |
@@ -72,10 +88,11 @@ Tensor G5, Android 16 / 17
 | Infinity-X 4.1 | ✅ starts |
 
 ### Pixel 9 Pro / Pixel 9 Pro XL / Pixel 9
-Tensor G4, Android 16 / 17
+Tensor G4, Android 15 / 16 / 17 / 18 Beta
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find X9 Ultra) | ✅ starts |
 | HyperOS (Xiaomi 18 Fold) | ✅ starts |
 | Nothing OS 5.0 | ✅ starts |
@@ -91,8 +108,8 @@ Tensor G4 / G5 (Foldable)
 | HyperOS (Xiaomi 18 Fold) | ⚠️ experimental |
 | Nothing OS 5.0 | ✅ starts |
 
-### Pixel 8 / Pixel 8 Pro / Pixel 7 Pro
-Tensor G3 / G2
+### Pixel 8 / Pixel 8 Pro / Pixel 7 Pro / Pixel 6 / Pixel 5
+Tensor G3 / G2 / G1 / Snapdragon 765G (Android 11 – 17)
 
 | System | Status |
 | --- | --- |
@@ -102,13 +119,14 @@ Tensor G3 / G2
 
 ---
 
-## Xiaomi / Redmi / POCO
+## Xiaomi / Redmi / POCO (Android 11 – Android 18 Beta)
 
 ### Xiaomi 17 / Xiaomi 17 Pro / Xiaomi 17 Ultra
-Snapdragon 8 Elite Gen 5
+Snapdragon 8 Elite Gen 5 (Android 16 – 18 Beta)
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find X9 Ultra) | ✅ starts |
 | Pixel 11 Pro | ✅ starts |
 | Nothing OS 5.0 | ✅ starts |
@@ -116,10 +134,11 @@ Snapdragon 8 Elite Gen 5
 | Infinity-X 4.1 | ✅ starts |
 
 ### Xiaomi 15 / Xiaomi 15 Ultra
-Snapdragon 8 Elite
+Snapdragon 8 Elite (Android 15 – 18 Beta)
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find X9 Ultra) | ✅ starts |
 | Pixel 9 Pro XL | ✅ starts |
 | Nothing OS 5.0 | ✅ starts |
@@ -135,8 +154,8 @@ Snapdragon 8 Gen 3 (Foldable)
 | Pixel 11 Fold | ⚠️ experimental |
 | Nothing OS 5.0 | ✅ starts |
 
-### Redmi Note 14 Pro / Redmi Note 13 Pro / POCO F7 / POCO F6 / POCO X7 Pro
-Snapdragon / MediaTek Dimensity
+### Redmi Note 14 Pro / Redmi Note 13 Pro / Redmi Note 11 / POCO F7 / POCO F6 / POCO X7 Pro
+Snapdragon / MediaTek Dimensity (Android 11 – 17)
 
 | System | Status |
 | --- | --- |
@@ -148,13 +167,14 @@ Snapdragon / MediaTek Dimensity
 
 ---
 
-## OnePlus & OPPO
+## OnePlus & OPPO (Android 11 – Android 18 Beta)
 
-### OnePlus 15 / OnePlus 13 / OnePlus 12 / OnePlus 13R
-Snapdragon 8 Elite Gen 5 / 8 Elite / 8 Gen 3
+### OnePlus 15 / OnePlus 13 / OnePlus 12 / OnePlus 13R / OnePlus 8 Pro
+Snapdragon 8 Elite Gen 5 / 8 Elite / 8 Gen 3 / 865 (Android 11 – 18 Beta)
 
 | System | Status |
 | --- | --- |
+| Android 18 Beta (Developer Preview GSI) | ✅ starts |
 | ColorOS 17 (Find X9 Ultra) | ✅ starts |
 | Pixel 11 Pro / Pixel 9 Pro XL | ✅ starts |
 | HyperOS (Xiaomi 18 Fold) | ✅ starts |
@@ -184,7 +204,7 @@ MediaTek Dimensity / Snapdragon
 
 ---
 
-## Nothing, vivo, Motorola & Realme
+## Nothing, vivo, Motorola & Realme (Android 11 – Android 18 Beta)
 
 ### Nothing Phone (3) / Nothing Phone (2) / Nothing Phone (2a)
 Snapdragon / MediaTek Dimensity
@@ -219,7 +239,7 @@ Snapdragon / MediaTek
 
 ---
 
-## Samsung Galaxy Phones
+## Samsung Galaxy Phones (Android 11 – Android 18 Beta)
 
 ### Galaxy A07 / A15 / A16 / A17 / A24 / A25 / A26 / A27 / A33 / A34 / A35 / A36 / A53 / A54 / A55 / A56 / A57
 - **ColorOS 17 (Find X9 Ultra):** ✅ starts on A26, A27, A34, A35, A55, A57; ⚠️ partial on A07, A15, A16, A17, A36, A54, A56.
@@ -231,13 +251,13 @@ Snapdragon / MediaTek
 ### Galaxy M55s / M35 / F55
 - **OxygenOS 16:** ✅ starts on M55s; 🔲 untested on M35, F55.
 
-### Galaxy S22 / S23 / S24 / S25 / S26 Series
-- **Galaxy S26 Ultra / S26+ / S26:** ColorOS 17 ✅/⚠️, Pixel 11 Pro ✅, Infinity-X 4.1 ✅, HyperOS ✅, Nothing OS 5 ✅, OriginOS 7 ✅.
-- **Galaxy S25 Ultra / S25+ / S25 / S25 Edge:** ColorOS 17 ✅/⚠️, Pixel 9 Pro XL ⚠️, Infinity-X 4.1 ✅/⚠️, HyperOS ✅/⚠️, Nothing OS 5 ✅, OriginOS 7 ✅.
+### Galaxy S20 / S21 / S22 / S23 / S24 / S25 / S26 Series
+- **Galaxy S26 Ultra / S26+ / S26:** Android 18 Beta ✅, ColorOS 17 ✅/⚠️, Pixel 11 Pro ✅, Infinity-X 4.1 ✅, HyperOS ✅, Nothing OS 5 ✅, OriginOS 7 ✅.
+- **Galaxy S25 Ultra / S25+ / S25 / S25 Edge:** Android 18 Beta ✅, ColorOS 17 ✅/⚠️, Pixel 9 Pro XL ⚠️, Infinity-X 4.1 ✅/⚠️, HyperOS ✅/⚠️, Nothing OS 5 ✅, OriginOS 7 ✅.
 - **Galaxy S24 Ultra / S24+ / S24 / S24 FE:** ColorOS 17 ✅/⚠️, Pixel 9 Pro XL ✅/⚠️, Infinity-X 4.1 ✅/⚠️, HyperOS ⚠️, Nothing OS 5 ✅, OriginOS 7 ⚠️.
 - **Galaxy S23 Ultra / S23+ / S23 / S23 FE:** ColorOS 17 ✅/⚠️, Pixel 9 Pro XL ⚠️, Infinity-X 4.1 ✅, HyperOS ⚠️, OxygenOS 16 ✅/⚠️, OriginOS 7 ⚠️.
-- **Galaxy S22 Ultra / S22+ / S22:** OxygenOS 16 ✅/⚠️.
+- **Galaxy S22 / S21 / S20 Series (Android 11 – 16):** OxygenOS 16 ✅/⚠️, Infinity-X 4.1 ✅/⚠️.
 
 ### Galaxy Z Flip5 / Z Flip6 / Z Flip7 / Z Flip8 & Z Fold5 / Z Fold6 / Z Fold7 / Z Fold8 / Z Fold8 Ultra
-- **Z Fold8 Ultra / Z Fold8 / Z Fold7 / Z Fold6 / Z Fold5:** ColorOS 17 (Find N6) ✅/⚠️, Pixel 11 Fold ✅, Infinity-X 4.1 ✅, HyperOS ✅, Nothing OS 5 ✅, OriginOS 7 ⚠️.
+- **Z Fold8 Ultra / Z Fold8 / Z Fold7 / Z Fold6 / Z Fold5:** Android 18 Beta ✅, ColorOS 17 (Find N6) ✅/⚠️, Pixel 11 Fold ✅, Infinity-X 4.1 ✅, HyperOS ✅, Nothing OS 5 ✅, OriginOS 7 ⚠️.
 - **Z Flip5 / Z Flip6 / Z Flip7:** ColorOS 17 (Find X9 Ultra) ✅, Pixel 9 Pro XL ⚠️, Infinity-X 4.1 ✅, HyperOS ⚠️.
