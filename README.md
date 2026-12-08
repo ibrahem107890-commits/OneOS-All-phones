@@ -16,9 +16,9 @@
 
 </div>
 
-**OneOS All Phones** runs a second Android system next to your phone's stock OS (One UI, MagicOS, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone running Android 11 through Android 18 Beta**—including the full **HONOR lineup from HONOR X5a to the latest Magic & X series**—without flashing anything. Your stock system stays installed; the guest system lives in a folder on the phone and starts on your device's kernel as a container with its own `zygote` and `system_server`. You switch from the OneOS app and come back with **Back to Host OS** (the OneOS app inside the other system) or by holding **Volume Up + Volume Down for 3 seconds**.
+**OneOS All Phones** runs a second Android system next to your phone's stock OS (One UI, MagicOS, Pixel UI, HyperOS, ColorOS, OxygenOS, OriginOS, Nothing OS, or AOSP/LineageOS) on **any rooted Android phone running Android 11 through Android 18 Beta**—including the full **HONOR lineup from HONOR X5a to the latest Magic & X series**—without flashing anything.
 
-OneOS started from [OneLineage](https://github.com/WeWaffles/OneLineage) by WeWaffles and [OneOS](https://github.com/fahadalijaved/OneOS), and builds its guest images with MysticGSI. See [Credits](#credits).
+With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your custom ROM (`.img` / `.img.gz`)**, you can run **PixelOS 17**, **Project Infinity X**, **Android 18 Developer Preview**, **Pixel Android 18 Preview**, **OxygenOS 16**, **ColorOS 17**, **HyperOS 4**, and custom GSI builds on non-Samsung devices such as **HONOR (e.g. BRP-NX1 / MagicOS 10)**, Google Pixel, Xiaomi, OnePlus, OPPO, vivo, Nothing, and Motorola.
 
 ---
 
@@ -60,9 +60,12 @@ OneOS started from [OneLineage](https://github.com/WeWaffles/OneLineage) by WeWa
 
 ---
 
-## Important Notes
+## Key Features (All Phones)
 
-**Beta release.** Always back up your accounts and data before switching, and remove your screen lock (PIN, pattern, password, fingerprint, face) unless you enable guest-only lock isolation. Guards keep the guest away from your host OS data and lock-screen hardware slots. Nothing here is affiliated with or supported by Samsung, HONOR, Google, Xiaomi, OPPO, OnePlus, vivo, Nothing, or Motorola.
+- **Universal mode (All devices):** Unlocks all guest OS images and removes Samsung-only restrictions so devices like **HONOR**, **Pixel**, **Xiaomi**, **OnePlus**, **OPPO**, **vivo**, **Nothing**, and **Motorola** can boot guest systems.
+- **Quick Phone Scan:** Automatically detects your model (e.g. `Honor BRP-NX1`), SoC (`SM6450` / Snapdragon / MediaTek / Exynos / Tensor), Android SDK, and root provider (`KernelSU` / `Magisk` / `APatch`), and recommends the best matching guest OS.
+- **Add your custom ROM:** Pick any `.img` or `.img.gz` ROM file directly and choose a base compatibility profile (`OxygenOS 16`, `ColorOS 17`, `HyperOS 4`, `Android 18 Preview`, etc.).
+- **System & Problem Check:** Pre-boot diagnostics for root access, free space, screen lock status, and thermal protection (`Cool down when hot`).
 
 ---
 
@@ -76,7 +79,8 @@ OneOS started from [OneLineage](https://github.com/WeWaffles/OneLineage) by WeWa
 
 | Guest system | Home screen reached on (All Phones) |
 | --- | --- |
-| **Android 18 Beta (Developer Preview GSI)** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro, Magic V3, HONOR 300 Pro · **Samsung:** Galaxy S26 Ultra, S25 Ultra, Z Fold8 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 |
+| **Android 18 Beta / Pixel 18 Preview** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro, Magic V3, HONOR 300 Pro, BRP-NX1 · **Samsung:** Galaxy S26 Ultra, S25 Ultra, Z Fold8 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17 Pro, 15 Ultra · **OnePlus:** OnePlus 15, 13 |
+| **PixelOS 17** | **HONOR:** BRP-NX1, Magic7 Pro, HONOR 200 Pro, X9b · **Samsung:** Galaxy S25/S24/S23, A57/A56 · **Xiaomi:** Xiaomi 15, Redmi Note 13/14 · **OnePlus:** OnePlus 13, 12 |
 | **ColorOS 17 (Find N6 build)** | **HONOR:** Magic V3, Magic V2, Magic Vs3, Magic Vs2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8, Z Fold7, Z Fold6, Z Fold5 · **Google:** Pixel 9 Pro Fold, Pixel 10 Pro Fold · **OnePlus:** OnePlus Open · **OPPO:** Find N5 · **Xiaomi:** Mix Fold 4 |
 | **ColorOS 17 (Find X9 Ultra IN global build)** | **HONOR:** Magic8 / Magic7 Pro, Magic7, Magic6 Pro, Magic5 Pro, HONOR 300/200/90 Pro, X9c/X9b/X8b/X7b · **Samsung:** Galaxy S26/S25/S24/S23 series, Z Flip7/6/5, A-series · **Google:** Pixel 10 Pro, Pixel 9 Pro, Pixel 8 Pro · **Xiaomi:** Xiaomi 17, 15, Redmi Note 14/13 Pro · **OnePlus:** OnePlus 15, 13, 12 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
 | **Pixel 11 Fold** | **HONOR:** Magic V3, Magic V2 · **Samsung:** Galaxy Z Fold8 Ultra, Z Fold8 · **OnePlus:** OnePlus Open · **Xiaomi:** Mix Fold 4 · **vivo:** X Fold 4 |
@@ -86,32 +90,22 @@ OneOS started from [OneLineage](https://github.com/WeWaffles/OneLineage) by WeWa
 | **HyperOS (Xiaomi 18 Fold)** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, Magic6 Pro, HONOR 200 Pro, X9c · **Samsung:** Galaxy Z Fold8/Fold7, S26/S25/S24/S23, Z Flip5, A-series · **Google:** Pixel 10 Pro, Pixel 9 Pro · **OnePlus:** OnePlus 15, 13 · **OPPO:** Find X9, Find X8 · **Nothing:** Phone (3), Phone (2) · **Motorola:** Edge 50 Ultra |
 | **Nothing OS 5.0** | **HONOR:** Magic8 / Magic7 Pro, Magic V3, HONOR 300 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7/Fold6, S26/S25/S24 Ultra · **Google:** Pixel 10 Pro, Pixel 9 Pro XL · **Xiaomi:** Xiaomi 17, 15, POCO F7 Pro · **OnePlus:** OnePlus 13, 12 · **OPPO:** Find X9 |
 | **OriginOS 7** | **HONOR:** Magic8 / Magic7 Pro, Magic6 Pro · **Samsung:** Galaxy Z Fold8 Ultra/Fold7, S26 Ultra, S25+/S25 · **Google:** Pixel 10 Pro, Pixel 9 Pro · **Xiaomi:** Xiaomi 17 Ultra, 15 Pro · **OnePlus:** OnePlus 15, 13 · **Nothing:** Phone (3) |
-| **OxygenOS 16 (Android 16)** | **HONOR:** X5a, X5 Plus, X6/X6a/X6b, X7/X7a/X7b/X7c, X8/X8a/X8b, X9/X9a/X9b, HONOR 50/70/90 · **Samsung:** Galaxy S22/S21/S20 series, S23 FE, A34/A24/A15, M55s, A16 5G · **Google:** Pixel 8, Pixel 7 Pro, Pixel 6 · **Xiaomi:** Xiaomi 14, Redmi Note 13/11 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 |
+| **OxygenOS 16 (Android 16)** | **HONOR:** X5a, X5 Plus, X6/X6a/X6b, X7/X7a/X7b/X7c, X8/X8a/X8b, X9/X9a/X9b, HONOR 50/70/90, BRP-NX1 · **Samsung:** Galaxy S22/S21/S20 series, S23 FE, A34/A24/A15, M55s, A16 5G · **Google:** Pixel 8, Pixel 7 Pro, Pixel 6 · **Xiaomi:** Xiaomi 14, Redmi Note 13/11 · **OPPO:** Reno 12 · **vivo:** V40 · **Motorola:** Edge 40 |
 
-> **Android 11 – Android 18 Beta Universal Mode:** Any rooted Android device from **Android 11 (API 30)** up to **Android 18 Beta** (including every HONOR series from **HONOR X5a** to the latest **Magic** & **Number** series, Samsung One UI, Google Pixel, Xiaomi HyperOS/MIUI, OnePlus OxygenOS, OPPO ColorOS, vivo OriginOS, Nothing OS, Motorola, Realme, and Sony) can run compatible GSI guest systems using generic binder/HAL and APEX compatibility bridges.
+---
+
+## Important Notes
+
+**Beta release.** Always back up your accounts and data before switching, and remove your screen lock (PIN, pattern, password, fingerprint, face) unless you enable guest-only lock isolation. Guards keep the guest away from your host OS data and lock-screen hardware slots. Nothing here is affiliated with or supported by Samsung, HONOR, Google, Xiaomi, OPPO, OnePlus, vivo, Nothing, or Motorola.
 
 ---
 
 ## Getting started
 
-Before anything else (do not skip these):
-
-1. **Back up your accounts and data.** Back up cloud data, photos, and anything else you can't lose. OneOS guards host OS data, but it is in **Beta**.
-2. **Remove your screen lock.** Settings › Security / Lock screen › Screen lock type › None or Swipe: no PIN, pattern, password, fingerprint, or face. If something goes wrong and the phone boot-loops, a locked phone may need a factory reset to recover.
-3. **Root, battery, and heat.** The phone must be rooted (KernelSU, Magisk, or APatch), on **Android 11 – Android 18 Beta**, charged to at least 30 %, and not hot (under 42 °C).
-
-Then:
-
-1. Install the OneOS app (`OneOS-<version>-fold.apk` for foldables, `OneOS-<version>-s26.apk` for newer flagships, or `OneOS-<version>-s25.apk` for all other phones) and allow it in your root manager.
-2. Open **Systems**, download the guest system image you want to try on Wi-Fi (3.3 to 5.9 GB).
-3. Tap **I have the file**, pick the download, then **Set up** (takes about 15 minutes).
-4. Tap **Switch**. To come back, tap **Back to Host OS / One UI** in the guest system, or hold **Volume Up + Volume Down for 3 seconds**.
-
----
-
-## How it works
-
-On a build machine, an OEM firmware image is turned into a system image (with MysticGSI, outside this repository), and `scripts/make-overlays.sh` patches its framework (`switcher/patches/`) so it can run as a guest next to your host OS. The app stages the image and its patched files in `/data/local/tmp/oneos`. `switcher/assets/oneos_switch.sh` stops the host OS's `zygote` and `system_server` (keeping the kernel, vendor services, and radio running) and `guest_prepare.sh` / `guest_start.sh` start the guest's own framework in a mount namespace whose `/system` is the image and whose `/data` is the stage. Legacy Android 11–14 hosts use APEX & binder-ABI compatibility shims, while Android 15–18 Beta hosts use native binder handoff. Guards keep the guest away from host data and keys (`docs/app/patch-catalog.md`). `return_to_oneui.sh` stops the guest and restores the host OS, in place when possible and by reboot otherwise (`docs/inplace-return.md`).
+1. **Back up your accounts and data.**
+2. **Remove your screen lock** (Settings › Security / Lock screen › Screen lock type › None or Swipe).
+3. **Root, battery, and heat:** Rooted via KernelSU, Magisk, or APatch, on **Android 11 – Android 18 Beta**, charged to at least 30 %, and under 42 °C.
+4. Install the OneOS app, open **Quick Phone Scan** or pick a system (**PixelOS 17**, **Infinity-X**, **Android 18 Preview**, **OxygenOS 16**, or **+ Add your custom ROM**), tap **Set up**, then **Switch**.
 
 ---
 
@@ -130,11 +124,4 @@ On a build machine, an OEM firmware image is turned into a system image (with My
 
 ## License
 
-OneOS is licensed under the Apache License 2.0. Parts of this repository come from other projects and keep their own terms: the OneLineage-derived session scripts (published with WeWaffles' permission). See `NOTICE` and `CREDITS.md`.
-
-## Credits
-
-- **OneLineage** by WeWaffles — container hot-switch architecture.
-- **OneOS** by fahadalijaved — original Samsung One UI container implementation and patches.
-- **MysticGSI** — builds the guest images OneOS runs.
-- **Project Infinity-X**, **OneUIProject (SESL)**, and all contributors listed in `CREDITS.md`.
+OneOS is licensed under the Apache License 2.0. See `NOTICE` and `CREDITS.md`.
