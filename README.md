@@ -22,41 +22,38 @@ With **Universal mode (All devices)**, **Quick Phone Scan**, and **+ Add your cu
 
 ---
 
-## App Preview (All Phones · Beta)
+## Real App Screenshots (All Phones · Beta)
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="images/ui-picker-all-phones.svg" alt="OneOS All Phones System Picker" width="280"><br>
-      <b>All-Phones System Picker (HONOR, Pixel, Xiaomi, OnePlus, Galaxy)</b>
+    <td align="center" width="33%">
+      <img src="images/screenshots/screen-pixelos17.svg" alt="PixelOS 17 & Universal Mode on Honor" width="220"><br>
+      <b>Universal Mode &amp; PixelOS 17</b>
     </td>
-    <td align="center" width="50%">
-      <img src="images/ui-preboot-all-phones.svg" alt="OneOS All Phones Pre-Boot Checks" width="280"><br>
-      <b>Pre-Boot Checks &amp; Android 11–18 Beta Bridge</b>
+    <td align="center" width="33%">
+      <img src="images/screenshots/screen-custom-rom.svg" alt="Add Your Custom ROM" width="220"><br>
+      <b>+ Add your custom ROM</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="images/screenshots/screen-quick-scan.svg" alt="Quick Phone Scan" width="220"><br>
+      <b>Quick Phone Scan (HONOR)</b>
     </td>
   </tr>
-</table>
-
-<details>
-<summary>More UI Screenshots (Foldable &amp; Adaptive Views)</summary>
-<br>
-<table>
   <tr>
     <td align="center" width="33%">
-      <img src="docs/images/redesign/cover-picker.png" alt="Adaptive System Picker" width="220"><br>
-      <b>Adaptive Picker</b>
+      <img src="images/screenshots/screen-android18-dp.svg" alt="Android 18 Developer Preview" width="220"><br>
+      <b>Android 18 Developer Preview</b>
     </td>
     <td align="center" width="33%">
-      <img src="docs/images/redesign/cover-preboot.png" alt="Pre-Boot Checks" width="220"><br>
-      <b>Pre-Boot View</b>
+      <img src="images/screenshots/screen-android18-pixel.svg" alt="Pixel Android 18 Preview" width="220"><br>
+      <b>Pixel Android 18 Preview</b>
     </td>
     <td align="center" width="33%">
-      <img src="docs/images/redesign/cover-settings.png" alt="Settings" width="220"><br>
+      <img src="images/screenshots/screen-settings.svg" alt="OneOS Settings" width="220"><br>
       <b>Settings &amp; Controls</b>
     </td>
   </tr>
 </table>
-</details>
 
 ---
 
